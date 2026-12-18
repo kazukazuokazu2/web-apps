@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-17T22:28:19+00:00",
+ "updatedAt": "2026-12-18T05:26:16+00:00",
  "source": "Yahoo!ファイナンス（yfinance で取得）",
  "quotes": {
   "^N225": {
-   "price": 58033.1094,
-   "prevClose": 58198.2109,
-   "monthAgo": 59662.0195,
+   "price": 60496.1094,
+   "prevClose": 59765.9609,
+   "monthAgo": 59024.2812,
    "yearStart": 50339.4805,
-   "date": "2026-12-16"
+   "date": "2026-12-18"
   },
   "^NDX": {
-   "price": 27406.2949,
+   "price": 27406.2891,
    "prevClose": 26252.6797,
    "monthAgo": 27001.7793,
    "yearStart": 25249.8496,
@@ -24,32 +24,32 @@
    "date": "2026-12-17"
   },
   "USDJPY": {
-   "price": 161.519,
-   "prevClose": 161.793,
-   "monthAgo": 159.523,
+   "price": 160.982,
+   "prevClose": 162.144,
+   "monthAgo": 159.504,
    "yearStart": 156.413,
-   "date": "2026-12-17"
+   "date": "2026-12-18"
   },
   "7203": {
-   "price": 3273.0,
-   "prevClose": 3319.0,
-   "monthAgo": 3414.0,
+   "price": 3306.0,
+   "prevClose": 3273.0,
+   "monthAgo": 3391.0,
    "yearStart": 3356.0,
-   "date": "2026-12-17"
+   "date": "2026-12-18"
   },
   "6758": {
-   "price": 4056.0,
-   "prevClose": 4020.0,
-   "monthAgo": 4271.0,
+   "price": 4136.0,
+   "prevClose": 4056.0,
+   "monthAgo": 4241.0,
    "yearStart": 4024.0,
-   "date": "2026-12-17"
+   "date": "2026-12-18"
   },
   "9984": {
-   "price": 4189.0,
-   "prevClose": 3766.0,
-   "monthAgo": 3281.0,
+   "price": 4298.0,
+   "prevClose": 4189.0,
+   "monthAgo": 3383.0,
    "yearStart": 4400.0,
-   "date": "2026-12-17"
+   "date": "2026-12-18"
   },
   "AAPL": {
    "price": 328.73,
@@ -94,39 +94,39 @@
    "date": "2026-12-17"
   },
   "GEV": {
-   "price": 805.2,
-   "prevClose": 767.07,
-   "monthAgo": 779.91,
+   "price": 767.07,
+   "prevClose": 706.16,
+   "monthAgo": 763.57,
    "yearStart": 653.57,
-   "date": "2026-12-17"
+   "date": "2026-12-16"
   },
   "OKLO": {
-   "price": 20.22,
-   "prevClose": 18.6,
-   "monthAgo": 22.37,
+   "price": 18.6,
+   "prevClose": 18.23,
+   "monthAgo": 23.03,
    "yearStart": 71.76,
-   "date": "2026-12-17"
+   "date": "2026-12-16"
   },
   "SPCX": {
-   "price": 152.41,
-   "prevClose": 147.21,
-   "monthAgo": 141.7,
+   "price": 147.21,
+   "prevClose": 149.25,
+   "monthAgo": 137.36,
    "yearStart": null,
-   "date": "2026-12-17"
+   "date": "2026-12-16"
   },
   "CRWD": {
-   "price": 241.1,
-   "prevClose": 235.13,
-   "monthAgo": 219.58,
+   "price": 235.13,
+   "prevClose": 231.75,
+   "monthAgo": 223.21,
    "yearStart": 117.19,
-   "date": "2026-12-17"
+   "date": "2026-12-16"
   },
   "PANW": {
-   "price": 465.99,
-   "prevClose": 455.27,
-   "monthAgo": 309.29,
+   "price": 455.27,
+   "prevClose": 439.64,
+   "monthAgo": 316.09,
    "yearStart": 184.2,
-   "date": "2026-12-17"
+   "date": "2026-12-16"
   }
  },
  "errors": {}
