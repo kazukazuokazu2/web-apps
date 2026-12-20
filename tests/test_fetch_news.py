@@ -136,7 +136,13 @@ class RepoFilesTest(unittest.TestCase):
             self.assertEqual(set(entry), {'label', 'items'})
             for it in entry['items']:
                 self.assertEqual(set(it), FIELDS)
-        self.assertNotIn('holding', path.read_text(encoding='utf-8').lower())
+        # 保有情報が混ざっていないかは、項目名（キー）で確認する。
+        # 見出しの本文には「CrowdStrike Holdings」のような社名が入るので、本文は調べない
+        self.assertNotIn('holding', ' '.join(data).lower())
+        for entry in data['news'].values():
+            self.assertNotIn('holding', ' '.join(entry).lower())
+            for it in entry['items']:
+                self.assertNotIn('holding', ' '.join(it).lower())
 
 
 class _quiet:
