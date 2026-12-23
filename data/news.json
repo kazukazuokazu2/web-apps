@@ -1,57 +1,57 @@
 {
- "updatedAt": "2026-12-23T00:59:03+00:00",
+ "updatedAt": "2026-12-23T09:30:35+00:00",
  "source": "Google ニュース（RSS）の見出し",
  "news": {
   "MARKET": {
    "label": "市場ニュース",
    "items": [
     {
-     "title": "日経平均は続落で寄り付く、米株安の流れ引き継ぐ",
-     "source": "Reuters",
-     "published": "2026-12-23T00:19:43+00:00",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcVZadEZScklESV9VcmkycG45MWp3ZWpxUDdnT2xUdU9FNENkdGxHQncyUkFWRDJHYWp1TzZKNk9acUlyZEktVG01cW9WQjRyYXA3VmtIOWc5N3BmclF4MmdObzhXeVY5Q2VYVHZGeDF4dFdqQmJfZXBtMFYxZVluVHpKZzlrUQ?oc=5"
-    },
-    {
-     "title": "日経平均株価、下げ幅一時300円超 米ハイテク株安で売り先行",
-     "source": "日本経済新聞",
-     "published": "2026-12-23T00:05:44+00:00",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQmFxZnZLd204VFhjbm1mVlJBVDJuUzViMGNtR1Fud2xQdTVPV1RsRDI5OExqRklhOEt0OTBySS1xaFcxdk1FQkttaUJzMHlHSl9ZMVJuaGtNWkpRRjNfVVlha0Z6NEs5dHVRTQ?oc=5"
-    },
-    {
-     "title": "ドル円午前の為替予想、161円台でこう着 年内最後の米重要指標PCEに注目 2026/12/23",
-     "source": "外為どっとコム",
-     "published": "2026-12-22T22:38:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56LUhLV0VFZkVWM21fei1CN0czNHJieGpXbXRBMldzRldZYTU0dTRKd2hxQVNLbE5GMkFuYXhpaGM2UHlwTGJ6bkhuMUszZ0o1Y0NEVUpodExhVTIteXRmbUwtTQ?oc=5"
-    },
-    {
-     "title": "日経平均株価、米ハイテク株安が重荷（先読み株式相場）",
-     "source": "日本経済新聞",
-     "published": "2026-12-22T22:30:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42WGxZMU9yS04tVF9tU19Qb1N1WWw2WmRzQnJzNUpENks3YkE1ZDdlNnBGSThqNmZPT25FR0tkUTN3VnhpZGtKc29WRzJ2VnhINlNXOUNJZl9SOW82bUZFbGV0YVZmak8yc081cg?oc=5"
-    },
-    {
-     "title": "アンソロピック株、指数採用が「売り時」に AI相場に警戒",
-     "source": "日本経済新聞",
-     "published": "2026-12-22T21:53:10+00:00",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QTlg2bV84Mzl0RjJhd3dPellnTGtEWUtQS0ZBMmpuTVlkMVJwc1FxOFhXN1ctM016Wk1kUU5fV1J2SElCby16RDEyQVUzNm44RU1GOE16WmktWjNJWVVCVXJ4RzZnb3RqOThrNw?oc=5"
-    },
-    {
-     "title": "【今日のドル円】昨日の振り返りと今日のドル円相場見通し「クリスマス前最終決戦！22:30の米PCEコアが162円突破の鍵、急変動と介入警戒にも注意」2026年12月23日",
-     "source": "外為どっとコム",
-     "published": "2026-12-22T21:22:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rWU9uNnI1WnRMVnhzM1BBVEdIaTd5bV9QSHFfdEoyZ3ZYLXJQZnBQYV9uYlVhQVpyWTRHRTJlS3dqekx3NUROWVc2VVFucUdodHY1X3lYS1VJOGdBb2ppVWtXOA?oc=5"
-    },
-    {
      "title": "日経平均株価の指数情報・推移",
      "source": "Yahoo!ファイナンス",
-     "published": "2026-12-22T20:23:40+00:00",
+     "published": "2026-12-23T08:25:04+00:00",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5"
     },
     {
-     "title": "米国株の運用成績を左右する為替相場の行方は？",
+     "title": "日経平均、11年ぶりの6月高値 年末もAI売りでアノマリー不発",
      "source": "日本経済新聞",
-     "published": "2026-12-22T20:00:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xM3Y5U0pjZWpuVnJkdkcxbnp5RFBINVFxdkwxWHNMd01VRGNFLUM5bHJlOER4Q2RLdEt2S3plcjJCZktkemE3c3F2cnZTNW9LLTM2V1ozd3ZlNkNIak81UEQ0WV9xbml3Q2Mxbg?oc=5"
+     "published": "2026-12-23T05:37:16+00:00",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DSWs4bHRkQWdYZ25iSHpOd2tOSW5HcG1rak93ZUZsa0dnSVZKX1VSVEZGYzhRWnZ4YjkyM1VfMUMtcVI2eHVnamFKR29sbFc2YTZaa0xVamNKeHl6UXFLekNNUW00d21wX3UzUg?oc=5"
+    },
+    {
+     "title": "ドル円の売りオーダー、閑散 今日の外為注文情報 2026/12/23 14:00",
+     "source": "外為どっとコム",
+     "published": "2026-12-23T05:21:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBNk9yUnhuVFhMd216dmUxckNkQVNNOVZDTi1ENHJlcGZhams5M042Mm5URkU2bG9zc2d5LUd4Qm9lNmt2VUVvckJNTFZ1YjBLeUtncHBmbDdBaEZST1ZLVk1wUQ?oc=5"
+    },
+    {
+     "title": "FX個人投資家動向｜ドル円はレンジ、NZドル円ショートが47.3％急増 2026年12月23日",
+     "source": "外為どっとコム",
+     "published": "2026-12-23T05:12:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wU2VQdHp6Rm1uT0hmYlZBT2lac2I0SnNESXRuY29WRlFMeTg2QWRLWGVQakpWcXQ2WFhLUnQ0aXFUcHZTMU5HZFpQOEVLQU9QZ2czblA4UF9iMVNGNjdlNWRUdw?oc=5"
+    },
+    {
+     "title": "【日本株】日経平均株価は上昇トレンド回復できるかの正念場！注目ポイントは？",
+     "source": "マネクリ",
+     "published": "2026-12-23T04:50:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsekpfQVZZRThmV2w5R1ItWTdoZ3hlQUFRbjNKaEtUNDAzN3QxWXBfLU5paTJJYmlvUWlDWWhOZkdlb1ltZzJmZUIzU1NlRG9sTzBiMHdoWdIBV0FVX3lxTFBsekpfQVZZRThmV2w5R1ItWTdoZ3hlQUFRbjNKaEtUNDAzN3QxWXBfLU5paTJJYmlvUWlDWWhOZkdlb1ltZzJmZUIzU1NlRG9sTzBiMHdoWQ?oc=5"
+    },
+    {
+     "title": "Ｓｔａｔｅ Ｓｔｒｅｅｔ ＳＰＤＲ Ｓ＆Ｐ ５００ ＥＴＦ[1557]：State Street SPDR S&P500 ETFに関する日々の開示事項 2026年12月23日(適時開示) ：日経会社情報DIGITAL",
+     "source": "日本経済新聞",
+     "published": "2026-12-23T03:35:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43d1BiNG5URHllOXdQNVF4eDRmVk10Sm9tMWg2S2ZVUTVSSlRObGhwRXhKd1FZNkNRMVpvbnVZLXVCa2VDMUZWdVF2U0ZmU21oc1o0SzB6TjBOZy1UYXIybjVON0pZdkNyYVE?oc=5"
+    },
+    {
+     "title": "2026年の投信10大ニュース 1位は「日経平均が初の7万円台」",
+     "source": "日本経済新聞",
+     "published": "2026-12-23T03:00:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBITFQyYnV1ZVVNZGt2eTE1VHBzbzdYcTZXVjBUMXE2VWk5VUo4SjBVZHRyazVLdTBZQ3QybUttWGh1LWJMLVF6UzBxa2x1R19pWFJDSGNlVWJiX2Fhakdsb2pmTVJQdHFNbGhuZQ?oc=5"
+    },
+    {
+     "title": "東証前引け 日経平均は続落 671円安、AI・半導体に売り",
+     "source": "日本経済新聞",
+     "published": "2026-12-23T02:45:10+00:00",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pTS1XZFhDblVFdFRVUGFycWFXLXkya24yWVdWVUEwU3VSWDdHcnJ6aXdOWlJaeHpPY1pSM1l1TmI1dG81NU4yQWtqRng3LWI2WXFTbmMzLWFxdjhVLVpvcUZtWGtaUzFpejJuMA?oc=5"
     }
    ]
   },
@@ -59,52 +59,52 @@
    "label": "トヨタ自動車",
    "items": [
     {
-     "title": "トヨタGR、初心者向けの「GAZOO Racing Rally Challenge Entry」を2027年から開始",
-     "source": "Car Watch",
-     "published": "2026-12-23T00:29:52+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zZEpmVzZjSXB0ckpXTkpsNjdUZ09DanV2dDBJbjFPaHhLOGQwa2dWdFNpRml1OHoxU3NZU2hGR3FtTnNLN2ZYR1hvTkVzVFMtRXN0ZlAzaGVjRkJwMzZNRy1ISmY?oc=5"
+     "title": "トヨタ自動車東日本（2027年2月1日）＜企業人事＞",
+     "source": "河北新報オンライン",
+     "published": "2026-12-23T09:05:04+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KQ0E1c09qMGJSOUhrb3liSmdnaVh1Z2ljcEhfUjNFVDFYN3hMTW16cy12RUJ2OUpLaS1KNElsVDczbDdZaGFTU2hwclVnQzl1Y1VOUWhmQzFJSW8?oc=5"
     },
     {
-     "title": "“機電一体”がコンセプトのトヨタ第6世代ハイブリッド 新型「RAV4 PHEV」の最新THSはSiC半導体で効率を大きく向上",
-     "source": "Car Watch",
-     "published": "2026-12-22T20:01:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KMDYxdy13ZUtwRmV2UldGMktweVgtbzVZSmQ5bHdFN0pkc3M0QVNJRmpOM0JvektadEZUSmdGUGs0MzJHSjRsbGw5OXptUGI2a2tmN1lQcVVLNzB6V0FydHpsRHdoZlZDZVB2eVgxc0Y?oc=5"
+     "title": "日産自がトヨタとエンジン提携交渉＝日経",
+     "source": "QUICK Money World",
+     "published": "2026-12-23T08:47:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRWVNrZEZKcVNLd0lFR2dNSDN5bFFGVVdDWmlnWmdyR0oydVNFLVBuek85MTNlM3ZDOTh5WFNZMFN3b3lENkNwWlV2UDA1Q3JPVmYyUFBB?oc=5"
     },
     {
-     "title": "トヨタ「元町工場」を大幅刷新 量産組立ライン全面改修へ 「老朽革新」の第１弾",
-     "source": "中部経済新聞",
-     "published": "2026-12-22T20:00:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FRi1qSGVZaHV1eTBPMEdFdFRpQ1ZmbzVIR1R2andHX1ZtMXVMbHk5Z1FGNTRmYnZteno5aVlfMld4MG1YRG05X0lOb1lnZm1QT3h1SjFsaU0zNVRGa2JPbWNUUkZMZlJFNnZsU3JhWW01NkE?oc=5"
-    },
-    {
-     "title": "【アナリスト予想】トヨタ自動車、27年3月期経常予想。対前週0.2%上昇。(アイフィス株予報)",
-     "source": "Yahoo!ファイナンス",
-     "published": "2026-12-22T13:46:22+00:00",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdnRpR2N5YUJyYnV2MHp0cVdRZDVNR1lXU3dEN1JDdVllQkpabXpLQ0FSTWs0dWwzbDRVVDNCOFFyQm55QlgzdzJUMVE2YUFwdEs4WFhFdy0xV0NVdU9HVV9ERDkzSXFBWkNRMUswX05tTzUwdWw5S3hnVFJsRnVJbmVteVpVM3M?oc=5"
-    },
-    {
-     "title": "【卓球】トヨタ自動車卓球部とデフ卓球日本代表が兵庫県西宮市で地域交流イベントを開催（卓球王国）",
+     "title": "トヨタ、愛知の拠点工場改修へ AI・ロボットを活用（共同通信）",
      "source": "Yahoo!ニュース",
-     "published": "2026-12-22T11:11:10+00:00",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pNTRDelpmZzI3bXMwV0JFMGwwV1JhQkZ5N3VXS3hsNHVWTDFhUzRYT2x3bXV1X3dpTzA4cC1uWWh4aklaU2tyQVBSRm5KT0Q2SlFQaTFSWkFRdWszYm8xc3N6NHZYRHhKWFBxRWpucnUtbDNELS1pbFdMcjdOUmc?oc=5"
+     "published": "2026-12-23T08:29:17+00:00",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWYnZ0Ym1KY0xIT2hld25lZEw1dEdUck1hc0xyOWM4RkMyQ1AxQTUzbktzUTNZbzFxYUdjdXhKd2ZJSEJFcE8xNTRHc0R6dHBoSEVVUVNlMXZzcUNuY0xnRC01Vm96MGdKV0JKZUJBYllfNkVtZ200Z01tSWt2Mm8?oc=5"
     },
     {
      "title": "トヨタの技術開発の現在地「技術IR」 | コーポレート | グローバルニュースルーム",
      "source": "トヨタ自動車株式会社 公式企業サイト",
-     "published": "2026-12-22T10:29:45+00:00",
+     "published": "2026-12-23T08:28:19+00:00",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qRlE2Y2h2N3B4WkV0cHNtUi1pZzBNcDFQX1d4bkZRSl9ER0pZVVZ2bUY2UVQxMG1MRzl6WkVRMVMyRlpGS19tSzAyS3dhZGI1NU9Ud3RlSmhqUTF1c0VCbVJmTTAxVktv?oc=5"
     },
     {
-     "title": "栃木トヨタが「いちごクラウン」トミカ制作 県産イチゴPRへ、イベントで配布予定",
-     "source": "下野新聞社",
-     "published": "2026-12-22T09:30:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KLXctbGxlVktWN2FSVlVQY3RQb2s5RWpCb05tWWhiY25pWm5vbnZlUGkyb1hDN0FtNVhjNnB0S1I3ZnljbV8ycTZKdjJEOXBMS2lDSXdjMS1RTm8?oc=5"
+     "title": "日産がトヨタとエンジン提携交渉 資本受け入れ視野、ホンダの出方焦点",
+     "source": "日本経済新聞",
+     "published": "2026-12-23T08:20:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PazgzQWxVUTRfdkpTUkpqVEFDaHZITThPc3N3RHQxN0pmRlBRSTB3Q2toeG9lci1RYm81M056clU0OTh2TW5JYVNEN3l6Zm9hSldJcW40Njg5M2VsV19oX0xib2M5alA0ZV9Qcg?oc=5"
     },
     {
-     "title": "最近のトヨタ｜トヨタの技術開発の現在地 「技術IR」電池・パワートレーン編",
-     "source": "トヨタイムズ",
-     "published": "2026-12-22T08:01:22+00:00",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4U0wzTHE0VWV5RXJrYXlsS05aME9JMTNmVDh2d1ZtOHpqZUJTd0s1NGR3OENUYTRZRzNyamZtVU1tbnRaS0xIT19KcWY3WTVQaFlRcm01X1AwXzhDMXEwRWMySmVVOGRRU1FfUFkxUk1BbjA?oc=5"
+     "title": "トヨタ、累計1,249万台の元町工場を全面改修へ 量産ラインを2029年から約4年停止 ｜Seizo Trend",
+     "source": "ビジネス+IT",
+     "published": "2026-12-23T07:55:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LMU5xemtTTXl5dlpid3cxbTZDVXNDU2ZvZk1UcXlyNWRHQ3lsdnF2Z1pMcXJOZGpUa2FfSEcycnhZOE55ZVR1bTBLQ0U1Z3c?oc=5"
+    },
+    {
+     "title": "トヨタの２７年世界生産、１０００万台 ＨＶ好調、中国は下期増産へ",
+     "source": "時事ドットコム",
+     "published": "2026-12-23T07:15:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR19vSU5PTHVjc2V4OUVNVjBvcHlubHJQb2hLdWhvWU44dTVHcldMSjhMUW5iMlJCaFFrU1NrRlY0T2JFWVpoa2NjLWhHRGNSTzZjbVRQVmozaDh4T0huYjl2akNkdThTYmZ5eVEyMVJDVENCNTBCZ05zZkRkVUtwdw?oc=5"
+    },
+    {
+     "title": "トヨタ 2027年の世界生産 1000万台の計画 HVは過去最高に",
+     "source": "NHKニュース",
+     "published": "2026-12-23T07:06:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOZmFyZDl2aF83N1dVUmZLSGJBVjlfcTZiWUNsdXBwRGdlbndPOVA1Y0Jhb1VmcDFvNUg2Sl9UUHJRX1VMczRZbmQ1Qkw1QVkzNXNBY05HWGZpeW9YMlY0?oc=5"
     }
    ]
   },
@@ -112,52 +112,52 @@
    "label": "ソニーグループ",
    "items": [
     {
-     "title": "vartique、ソニーの「MR Cruise」向けに走行中の車窓の空だけをAIで差し替えるアプリを開発",
-     "source": "PANORA",
-     "published": "2026-12-23T00:32:07+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50WDJWazVERTJwVDVoRkNqZGtXakFqazl4UXoycmV4TG83SGdsSEJod3hqSUh6ODJZcUZxejkyVVFpNkxKLXVHNWxSVTk?oc=5"
+     "title": "ソニー、タムロンの完全子会社化提案を撤回 タムロンは独立した光学メーカーとして運営継続へ",
+     "source": "mashdigi.com",
+     "published": "2026-12-23T06:00:22+00:00",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01Z0ZaWnF3N0dDQVN4MW83a0UxOXFrQ1ctNGQzQ21GZGFDQ3JqUFBCREpDVEdzdzJranJSY0dWU0ZfZ096cmM5NlltNktiQlRjTm1QMVY0UjlQUjEtek9oRnBYX2p3akdPZEV1UTNZekZhLTBBVFplejU3X1k?oc=5"
     },
     {
-     "title": "【開発事例】走行中の車窓の“空”だけをAIでリアルタイムに差し替え。vartiqueがソニーグループ「MR Cruise」向けに映像加工アプリを開発・納品",
-     "source": "PR TIMES",
-     "published": "2026-12-22T23:00:01+00:00",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KaWhUdHlCTnZpNXJhaG1YeEt4Rlg5ZlJaSFUzVTdzT04xSzAtMnZGeDJOaHZRM2Y0dlFHVGZ0bU5VaEhRNFFRMWc1R3FrVTE0NTJ6LVo1Y19YUlgwTjNrS2xCbWFQWlFNRDY4?oc=5"
+     "title": "ソニーの本社ビル、売却へ。",
+     "source": "すまほん!!",
+     "published": "2026-12-23T05:30:23+00:00",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kV0hncGhyWEVKLURIX1dtTERPcHpFT20zRDdQREFUSmpXRU4tWUgwcUNVNE80ejNZcDRucnFxQTNtSUJDWnV2eDB5N3laM1d2bHZZUC0zZk9LS3hDVE1LYkJnaThCY3BDXzVmZ2NJWWswamNU0gF6QVVfeXFMT01DQXFHbW9oZlotc3lVRWUtc2pYVXUtWGVkMUdidmxBcURLSzJ6U3pfQWF5WDlXRDhiaHNZLXlfRjMwaWV3VTlJTjJwMnBsYWd0XzNKSW8yejVSQm11NzMwd2dCY3BacUpET3JpaFo4aTQ2ODJDTFdUdkE?oc=5"
     },
     {
-     "title": "ソニー、タムロン買収撤回",
-     "source": "NNAアジア",
-     "published": "2026-12-22T15:00:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9xOFhwWF9iQXA0NmVfaW1fYUIyOC1WNEN3RGZLek9lZ0l1SUlDSFJOTmdXbzhMYV83Zjl1WTF0QnFkMkZGV2c?oc=5"
+     "title": "ソニー タムロン買収撤回の理由判明 両社の発表に見える微妙な温度差",
+     "source": "ミラーレスカメラ情報",
+     "published": "2026-12-23T03:29:03+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VVS1oQWE0TWRrS2poOTNYbnY4OVFSa3JkNDZlQnNCNGtwM2JPSlJVVlpMZGt1OTI5Y0xXTWhiM01abXpWMk5LR2laTkxxQ1g3OF9pdk1ycGFkajNnaHYyUzAwak5rQms?oc=5"
     },
     {
-     "title": "「PostPet（ポストペット）モモ」とソニーの商品が特別共演！1997年誕生の節目を飾る特別企画、PostPet30",
-     "source": "ニコニコニュース",
-     "published": "2026-12-22T14:21:40+00:00",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPWjJpWHdvRTNVYVhNYkF3bGY5eEQ1VEhsMzdaNUE5YVVXUU83Y0xqNWhfTFhTTGhseW12N0ZtX0pxVlc2NE15RnA3WGduM1Foc3BlMFlCLVRkMy1JdmRNbnB3Tkx4dTZEYWhldnRDdk05WU9fUGRkU1dKcw?oc=5"
+     "title": "ソニー生命、ソニーグループ本社ビル売却へ。譲渡益約2700億円",
+     "source": "Excite エキサイト",
+     "published": "2026-12-23T02:41:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wS1NZVjVGVmZPOGZKWGpoSTlmZnA4d3FsWng1M0pyc3loY3V0SEFxWFM4V0NLVV9QcVZMS1lPMkpReHpkdnFrbnVta2o5Wk51WGVZTnpsNk5OV0k2NDJWM1JheTlTMjNRWEdqaFFFdG93UWM?oc=5"
     },
     {
-     "title": "ソニー、レンズメーカーのタムロン買収提案を撤回",
-     "source": "アラブニュース",
-     "published": "2026-12-22T13:47:21+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUER2TUZMZGROb1NCSmh4S1RvcEE0TW85ZkVDWEcwc1lLRjN2ajJoUTFMZzM1NUxxY0Q4ck5NNENTY3kzRWo0b1JQRDJReDBKYjR6ZkY1eHNMeXBjd2NYRU1xa1JxMlUxUVM1b2pBNnRPZ1Eya0xaS3lmS255UWtOOWZzMWFVOUc4dU1JejFIV2FucmRSTERpR19XTVBHSzZvY2FTWS1kblI4T3lnQ1RDNmFpWXFxQThIVTBvT0k2eTEzdmlaTkVWNDFEQVRKanBEeTI4bUlZRkdtVE8yQWRIMU9PWldCeUdONzFpbTJ3S3VPbnNtZkJ4Q0tzOEJTaEF0VDJndUdNNHVfTGRmb1N5czJ0RXlFOC12bnJWWmlzYVNLNC15bmpFTmYyU0V4NmlOTEtLOXdjV2VJWWhkYk1mblluU3l5TWU0VmVaZUlrdTlNVmYzTVpYbHR6SQ?oc=5"
+     "title": "ソニー生命、ソニーグループ本社ビル売却へ。譲渡益約2700億円 (AV Watch)",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-23T02:21:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZXFzcmdIdFBCVlN4eldtWXVJVXkzTmdLYzBuc1UzWWxYaFdGR3Vsa2JIaXd1SkpuWlp5XzQ5bUxqNC12Tnk2TmxOcTBnSy0wSk41SldLSUlDNFJRcUI3MG1HVGlaOGhqYkJCRzQ5OTI0M3F3ejR2bl8ycURhR2ZTSEdlRG1UR3lMNWlfS0Zn?oc=5"
     },
     {
-     "title": "ソニーがタムロンに対する買収提案を撤回",
-     "source": "デジカメinfo",
-     "published": "2026-12-22T12:47:25+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtamNXdXFtYzFlV0FrOVpTZGtycWtqTVN0MTlTS1I1dHZUcGlhMGo4VWhpZEpzNkZmZDlUbUIyMVFjcFEzdUtWZm45cy1od2h3Y1R1Q2Y4OFdjTHUt?oc=5"
+     "title": "ソニーＦＧが戻り足鮮明、「ソニーシティ」売却で財務面でのプラス効果を意識◇",
+     "source": "ライブドアニュース",
+     "published": "2026-12-23T01:26:46+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JT3FsbG5pWm4yTDFWMVA1ZEs3WE9MbU1kZ05qdzRjUHNsYVA4d2lfeTl0MUVJX3BTODMtdk1Na0ktRHdGNUs3UWpLbkliWmcxZ2RjRS01bHJyUmNCYjNR?oc=5"
     },
     {
-     "title": "ソニー生命、ソニーG本社ビル売却へ＝譲渡益2700億円見込む(時事通信)",
-     "source": "Yahoo!ファイナンス",
-     "published": "2026-12-22T12:23:41+00:00",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLVhKdVNINS1uOVMwb29pOWczdkdfQUZzejlzSnFtdXVNWnpmYmIyYjU0MjFpX2JnREFJU3Z2WGFBTWRWOUtFM09HOFRzUkFQMjU0NlQ1VjFmZEo2U3otWklvSUJ0bkc2Q3pmMEdNdG9YSnVVeXhDUVBkajdWam9JT0xmUzBQT28?oc=5"
+     "title": "ソニー十時CEO、PlayStation・カメラのメモリーは2027年分もある程度確保と説明。業績説明会では次世代プラットフォームの開発は予定どおり、PS5の来年度の販売台数は徐々に減少へ。",
+     "source": "ソニーが基本的に好き。",
+     "published": "2026-12-23T01:01:21+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3TGNBMGJkb0V5elAtVkcxLTY1dkJlcjJ6a1NrR0d2WjdFS3hxRWNkUEM2bjEtTkI1TXAzcjMzSFlUQjZHbzQ3bXVJRmF5VlJIMUJXaw?oc=5"
     },
     {
-     "title": "ソニー、タムロン完全子会社化の提案撤回を決定",
-     "source": "Tokyo Brief",
-     "published": "2026-12-22T11:09:45+00:00",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNckdMNGZ1RlJld0NqTXJfV05adFFwVWxTRm14WjZhZ3RjVU1hcnFZSUNZazNRNW1aSlBuQllYR0hITE5GSWNiVTh4b21uNWxiWDh3VS1SM1ZFX1VPWGQ2cGhfUlFxTm9kMFZoV3ZUaHlvV183WWI3cDdCcE10TEF0em9yWEQ1YzQ?oc=5"
+     "title": "実写版『ゼルダの伝説』初予告解禁、初っ端に「SONY」ロゴ現れ驚きの声 ソニー系が海外配給や共同出資するため",
+     "source": "オタク総研",
+     "published": "2026-12-23T00:00:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jSmpoOTlSZ3ZqUEp6X2JXUzZFd3ZoWTZEWU00bzlkbVpVYm10dVB2TE5yMHJESldwLVZvM3R1dUlXQjBJLU5xYnEyWQ?oc=5"
     }
    ]
   },
@@ -165,15 +165,27 @@
    "label": "ソフトバンクグループ",
    "items": [
     {
-     "title": "孫正義氏、教育でのAI活用に持論 「使い倒すべきだ」と強調",
+     "title": "【2026年人気記事ランキング】今年公開した380超の記事の中からトップ30位を発表",
+     "source": "ソフトバンク",
+     "published": "2026-12-23T02:00:05+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Gd1I4bGNKLTlKV0ZULUNGazFpRmE2RXlHYWwwV08wZUFJT2xyd1VYRzNmdnJCN3huLUFCVk9qMFlVbkRDM3ZqUnJUOWhCLVBGeUh0RXBPYTB2WjNv?oc=5"
+    },
+    {
+     "title": "孫正義氏、子どもの教育にAI「使い倒すべき」 規制は必要も開発減速に否定的",
      "source": "BigGo ファイナンス",
      "published": "2026-12-22T15:05:00+00:00",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VSDYyZzV0QWtKSUx6SmhOMDBjVVBRUVc0Vy1lTVY3V2g4Ym82SUpkQTg2SHU2S2piVHJUU1dRMktYOG94WGRNZGtYYnhLRHpQWTdmbHFKWTBYYXoxcFRNdjV2STRESkRPLU1yaVZiZENkWnRy?oc=5"
     },
     {
+     "title": "孫正義会長「教育にAI使い倒すべき」 規制や管理は必要",
+     "source": "au Webポータル",
+     "published": "2026-12-22T14:59:29+00:00",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kME5wWXFWYnIzeTRjZ24zd0hkOTJ6cDlfVFdVREk1UjJveHY0bUJpNGprZHRpdDFkOWJMdUNZaVhpbDlFS3lCLWRueU1tbkZTM0FTY1AxY09zal9DRW0xWjRLVUhwUEFacDNsSUl3?oc=5"
+    },
+    {
      "title": "ソフトバンクグループの孫正義社長「子どもの教育にAIは使い倒すべき」",
      "source": "TBS NEWS DIG",
-     "published": "2026-12-22T11:32:31+00:00",
+     "published": "2026-12-22T11:32:00+00:00",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZZU5KRy12V05pa1c1WkJvWVJJVVVBbXFrbWtpSjVJa0QyeFRxdFBPSldCZXp1TGpzQnZrWUhaQkw1MnNLcTFLTnJscmdFRFpkR3BUU1VFMA?oc=5"
     },
     {
@@ -183,34 +195,22 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR0pWY3BJdzg3STFVeXlJY2tjNW9hRlF3dWpSczRBSlhNcjBLSnZMWFVzUzZ3MWh2S2M1RDBWNXVfQmFzeTdGUTNwUmw0WDdSazI2R3NWZG9XRWVQTlMwWXVWZ19KS3QweHdZSUg2WHpDUWg3MjlJREpVR3F4dWd4NHFOQzk0bUp6bHRweU9R?oc=5"
     },
     {
+     "title": "「Patching as a Service」の脆弱性診断が経済産業省の「情報セキュリティサービス基準」に適合",
+     "source": "ニコニコニュース",
+     "published": "2026-12-22T09:45:37+00:00",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2ZWN2RTMzdEtZMllLRHh6c0F4b3ljbldURWJkTEFVQnI5d05VMXNTMkx3SzZNbWIxeWZwMWdPWGJRMF9JR2lZVnhVZ0VMTElSMkRESTYyR1NQZjNIX0duSm1IeEJ3V2h6R0xWeGl2aDN2dmhLTW1ybFFtdw?oc=5"
+    },
+    {
      "title": "ソフトバンクG株が急騰、それでも純資産価値の半分以下？",
      "source": "CRYPTO TIMES",
      "published": "2026-12-22T05:10:01+00:00",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fS0x3MTB6bFU0a0ZnOVFnYTBMbzNOS0J2SnI1TVd0ajFxN2dXNmRScG9aNFpIcEsxVE9rNENPUEhQQ0t5akllSkhKZkRMVWNwRFRsN0EzU2pfZFpxQ2Z6REtnVlB2U0Rqbk1j?oc=5"
     },
     {
-     "title": "【1/28開催ウェビナー】ソフトバンクグループ企業×エンジニアが解説！生成AI業務効率化・ソリューション構築実践術",
-     "source": "AIsmiley",
-     "published": "2026-12-22T02:29:17+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrU0o2bnFQNlR5QU43UjV1aEd6b1RtUE0wa0tieFd1aTV3bXp2SXZ1emdONnpkazJZZGw3ZkRGNWFFdVEzdEZnTkt1UkdYcFVycmRvampqeWxCWW8?oc=5"
-    },
-    {
-     "title": "ソフトバンクグループ 3年連続赤字でも強気の理由【WBS】",
-     "source": "テレ東BIZ",
-     "published": "2026-12-21T16:08:33+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PWU8tZE9kRmpVQ1VROEk1d3BNLWxOSVFFR0Ffa1VXWFFSZXFnQU9JUjUwbUxGUEFPSTlDMy1yM3RXZ2NxbEFlYjh1cFFQYWZVX0VHeA?oc=5"
-    },
-    {
-     "title": "氷河期トレーダーK (@GenerationXXXk) on X",
-     "source": "Howl.link",
-     "published": "2026-12-21T09:41:07+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB5RGUzb1ViMTF5SS1jeExRekUwNzYxUUJRekZnbkFCemFxZ3d5SHB5ZEhXeS1BU2pCZVVN?oc=5"
-    },
-    {
-     "title": "【9984】ソフトバンクグループ急騰！アンソロピックの次はOpenAIか？",
-     "source": "Howl.link",
-     "published": "2026-12-21T08:22:52+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8wZHpkOElLeXdBTmFCR21lTExpNWhodExZUHZsX3h6MkNJaW9QQ1B6dTJ3bVd3T0FGX2sw?oc=5"
+     "title": "＜個人向け社債＞利率トップ3はすべてソフトバンクG、4.75～5.12％の背景に「1兆6,780億円」の発行額。2026年の「3％超」主な10本を振り返る",
+     "source": "LIMO | くらしとお金の経済メディア",
+     "published": "2026-12-22T02:55:46+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xbnN1YUtGX3NWT2NoYlhqYV8yc1lSeXg1Ty1BSFlkVUdXRGY4VlU4eHpIQ1hybnhVQlc1eWNWZEhlcHh1NFVLUlNodTFXQThPRDNoX1ljeUpjODQ?oc=5"
     }
    ]
   },
@@ -218,52 +218,52 @@
    "label": "Apple",
    "items": [
     {
-     "title": "アップル「iOS 27.4」など6種のベータ版、公開からわずか1週間で異例の一斉改訂",
-     "source": "CNET Japan",
-     "published": "2026-12-22T23:52:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nSGRhd2E5c0tqM3QtVWFRT2FKT1ZhMjhZaVkxd1hfaXVmc0poZDZjbjZhbmFJaHR5UDRYWTA0OHRvd3l3dFdOT1pkNVBIVVFfT0E?oc=5"
-    },
-    {
-     "title": "アップル、標的型攻撃で悪用された脆弱性の修正パッチを公開",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-22T23:28:45+00:00",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfS201SVpPN19GNFRnVEw1YlRQcnV2bmdFb0xEQ1lzdTZNWV9YaEhWdWtQOTFfbm9rYVZ0amMteWpPS2JnSnhGZFhrWWF4VGNoZTlXZmNTT2V5ajdUTnBVaV9kOExOYmFvdUxzN0YweFctdjliTUJyRUg4UU1rUU0?oc=5"
+     "title": "【Amazonタイムセール】Apple「Watch SE 3」の44mm GPSモデルが14％オフ",
+     "source": "エルミタージュ秋葉原",
+     "published": "2026-12-23T07:49:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RU3ZyVE1nX1NRQjJwODBNUXBnSDZJb0xoVXJMTzVoNFRMWGRndy1tVkh5UFhyeTdOVFo2ekk4dWo5a3ZSOXdoMTFjdnI3U3ZXb1hGTFRDQ1pieVVmRFJIUA?oc=5"
     },
     {
      "title": "アップル【AAPL】：株価・株式情報",
      "source": "Yahoo!ファイナンス",
-     "published": "2026-12-22T21:55:29+00:00",
+     "published": "2026-12-23T06:47:30+00:00",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zdy1BbWVMbngtc25KdnZTclVZbTFNZ1h4dVZCeTZ6c2pUM1k2SVFzZTdiaHZqTFFKZ1pvcUFrdjlhMUVjYXRLLWdjTmZ5Y28?oc=5"
     },
     {
-     "title": "AppleがiOS 27.3.1を公開、標的型攻撃に悪用された恐れのあるゼロデイ 脆弱性を修正（CVE-2026-145459）",
-     "source": "合同会社ロケットボーイズ",
-     "published": "2026-12-22T21:15:20+00:00",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZHJDTE1mUEZtdkhkbGF6QVZ5ZGo3a2ctNm5sdC11eEFHQXgyZk9kU01pMzJjZ25EalczWlV0b3ZwOXNzeThvZzhyN1RSLUZHUzlwcDRQMUZ4azQ4ZEJYMG9EbnZMN2ZVTWtCRWZKWDdEcmhFWFlSRVV1ZTRJcGU2YTJNaTlNX2VCWHRNRTM1STFJNzdiT0d4TlZjWkQyeHpPQVNxaG5n?oc=5"
+     "title": "Apple整備済iPad、23モデル追加。M3 iPad Airは13.5万円から、12.9インチiPad Proも在庫有り",
+     "source": "ゴリミー",
+     "published": "2026-12-23T06:22:30+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tMFpWY2g3WDlWRkctOUxabWlfV0R1STBoR3ZEak1wbTFOaHZmMFFhZkhkbnNfN3BrMzhrVVY4eVpoU2UxODZOLWR2Nk5ScURhRTJHVWo4WWg?oc=5"
     },
     {
-     "title": "アップル、脆弱性が「極めて高度な攻撃」に悪用の可能性 特定個人標的",
-     "source": "Reuters",
-     "published": "2026-12-22T21:12:40+00:00",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLTmlIRFFmSEljYTVkak1BaE5yQ3R1LXhlc3JKdXlGdXRueXhBNXQxNDJiSVJJVkdtYU1nY0trY2I2S3JJUU5yQmpkd0s0eDBfdm9QR2F5cXZwbEdLcF9CT0VrUWZSRnZSczNLejltS0M5cE44ZTJVSzhUVGxFYUk?oc=5"
+     "title": "【最大4万8000円還元も期待!?】アップル2027年初売り、対象製品と還元額を予想",
+     "source": "ASCII.jp",
+     "published": "2026-12-23T06:00:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RVjNiWmlIVUl4YkJYVlFFNHc5d0ZuRWZqZEtxZGZDNVJ2T3cxTTRISUlCR25Ubm40TGRtTnFLX1JLMjB6LUp3RC1qMkFLdVdnMlo4bg?oc=5"
     },
     {
-     "title": "ＪＡ全農×タリーズ 「＆TEA 信州りんごのアップルジンジャーティー」26日から販売",
-     "source": "JAcom 農業協同組合新聞",
-     "published": "2026-12-22T19:00:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwY09ySDJpZFo2THllMGtsWUM2NWV5VEZwUEhXQmVnWmpEQ0FDWGJZSHBUTHFjTDNkWHZHdGJoaWlzWHlYZGRqOGkyYVBvY3dhYTVHU3p3Z093QXh4b1ZLS0dxV0I?oc=5"
+     "title": "エレコム、Apple Watch向け10H強化ガラス採用の保護ケースとフィルムを発売",
+     "source": "ASCII.jp",
+     "published": "2026-12-23T06:00:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45Q2kzVW1LX2s5aHpLdlF2VEd2MDRNWGU5dDkycUJmallnZEEzcVZESXpSNHItLTR6bW91amVja1k2RFJjdTlNb1ZfNlJMRWdOdjF2SA?oc=5"
     },
     {
-     "title": "【10%還元】コンビニ4社で「Apple Gift Card」の購入・チャージキャンペーンが開催中〜最大5,000円分、1月5日まで",
-     "source": "Touch Lab",
-     "published": "2026-12-22T15:20:50+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRRVVobWEtM2RmT3g2aUV4QXY3dExnWkdFOEZnX2xHd05PbFNKaGd0VGptY0Vyb3dYbFp4eEM3WERDb2tpeEE3Zk9RUVl1eW1xTFdTSFJzTG9vQ3lvNE1wVXVJc3Badw?oc=5"
-    },
-    {
-     "title": "アップルの新型MacBook Pro、直接タッチ操作に対応 2,899ドルから",
+     "title": "オーロラ・シリコン、アップルのM1〜M6チップ向けLinuxベータ版を公開 Steamゲーミングにも対応",
      "source": "BigGo ファイナンス",
-     "published": "2026-12-22T12:25:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LVGozWU5JeUt1MXRBWkQzdVhUenhBYlh4X2JQbHlqZVhRTHdBeXVEbGRiRWg3dERjSFo3eG1rQzNLNE42NWM1ckdLa3lYVm56T1o1STlxaGdRblhhM3pGUzJ2VkNGVmtlbWRLRjFOeF9oTGo4?oc=5"
+     "published": "2026-12-23T05:55:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uOFZMRWdWWVlpMzRBREZSd0cyeElHRGNPOTQ2MDJRQUR3MGlFSHJ5Mmg5NjhSdzBqaXZNb0tNUFFySmlJbGVhNWhWRTFKSF9OdWlYbXBDYmNOS1UyRjFKeUR5MnRHMlhsTF9KVmtPX1Q1RjRq?oc=5"
+    },
+    {
+     "title": "「Apple Watch SE 3 GPSモデル」がAmazonでセール、最大15％オフ",
+     "source": "ケータイ Watch",
+     "published": "2026-12-23T04:41:15+00:00",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhaC1iRG9pWmJmdERNQ0tOUGthUEhGV2cwSVg2R2p1dzlUVmZ2SmZoejRSTnkwbXh3RHNOMDZLbGdtZmgxNURuaVpfVFpRMktDVjFXZFRZZERhZkx6eFIzekJmN3ZjeWJDVW9oWTZR?oc=5"
+    },
+    {
+     "title": "Apple Gift Card、コンビニで10％還元開始 私なら25日まで待ってファミマで買う理由（しょうこちゃん） - エキスパート",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-23T04:13:09+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0xWemJsQkhaTWxxR2FhcXcxTE5fZlZaRG1TRF92NXh5eG5MM1VmQlBFdmRNdEljLVc1UGFiSTlad016WW96cWZWQUVVa2M2aUdCbklnUWJWbmxzaXprSjBvNmRLY3cxZm5lWlg4akVGQnpUMko1UzlWTHE1NnhJZmJKWWhYamlv?oc=5"
     }
    ]
   },
@@ -271,52 +271,52 @@
    "label": "NVIDIA",
    "items": [
     {
-     "title": "エヌビディア半導体､米軍攻撃に使われたイラン製無人機から発見-米紙",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-23T00:21:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4Q1Z2WnhVYUhJc2YzTUlYZnBRelpVaUtVOHJfUU50LUxnWG9vdW1rd1V3Y3VCb3N0eWNQbWwyVjU1aVZsSWhSTmM5N1lvS08zUkVRYjhGM3I5U2tQa3U2bGpQMVBsZE5zdVhuZGNoUWhLMW1f?oc=5"
-    },
-    {
-     "title": "Ｓ＆Ｐ、エヌビディア格下げ 輸出規制違反リスク：時事ドットコム",
-     "source": "時事ドットコム",
-     "published": "2026-12-22T23:25:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xQnNqTHhySGNnMG0tWF9ZQTdaSGRsVm0zYUEwRVZ3bEo0NmZ3TFNlQkNkMzM2cy1nM0pEWDFqaWxLeVNEOGJfOFNVVEZrMEMwdHQxV2lrZHFSYlpHSmUxZElTRQ?oc=5"
-    },
-    {
-     "title": "ナスダック株価指数下落 半導体規制やエヌビディア格下げで",
-     "source": "NHKニュース",
-     "published": "2026-12-22T22:01:52+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zd0hqSjFuSXMybjRkdUhqN0ZZdHpjZnhMampCTGs1d0kyYko1dTU1ZHZEV1RKTkNKeTBGNjhpYURXM0NWa1duWjR3QjlfLWdMbTRsYWZKV3J0Z1o5WWZz?oc=5"
-    },
-    {
-     "title": "S&P エヌビディアを1段階格下げ",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-22T21:30:50+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5INGxuR1ZkUnhncmt2TDlTaVdfVFd2RDJHbUV5NUpQYkNqbEJaNlZSQlAzRnJaS3JmVzI0czFjWnE4QkxiODJSWE1BYmNiUS1k?oc=5"
-    },
-    {
-     "title": "米S&PがNVIDIA格下げ、内部統制に不備 目標株価下げも相次ぐ",
+     "title": "アドバンテスト続落、米NVIDIA株の下落が波及（23日の株式市場）",
      "source": "日本経済新聞",
-     "published": "2026-12-22T20:20:53+00:00",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ueGNJQ01iWmd3c091UDM3RFlldmFmMmswODZqU0h0ci1PS3VJNi03Q3V3QkJ0QTZ5UzJzWjZtMlhMZUl2UVpMQWJFVEladVdyTTNhb0V5dHN4WDZfZ1lJZVc5VGRzZVFnTnhfSQ?oc=5"
+     "published": "2026-12-23T07:30:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XVUxZWmd6S29aaTBvdTNTcmRNX3YxWVpLRmRoWWZ0TGkzM0Q2dEpfLUR3UlJNXzRZY2xKejNVV3VMSlJ6UnoyX0RHRHBmWEV0Y29IWHhwLVZRWWhXRk9maU1QSDVTdzMtc2YxZw?oc=5"
     },
     {
-     "title": "エヌビディアの格付けを一段階引き下げ アメリカの格付け会社が発表",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-22T20:20:35+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JUHRJT2VrdWxRZGJYWjlYdmxfdGZkN0pWRnJFSjA5cWpJNFR0MFc0ZFRBUWVlaDMxTWRNRHVOdklvUmRKcjZNbmJYZzVWRXd3dzNWWmFxMA?oc=5"
+     "title": "エヌビディア【NVDA】：株価・株式情報",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-23T06:43:28+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xcERaYlUwR2Rhb0pfZnNyNExXTmhkeHd5MjVsSTNwdG9tR041dE1hYkdPSGswOTFranNkVW85U0cwQ25CaGh0bzJEbnk3UkU?oc=5"
     },
     {
-     "title": "エヌビディアの格付けを一段階引き下げ アメリカの格付け会社が発表（TBS NEWS DIG Powered by JNN）",
+     "title": "イラン無人機にエヌビディア製チップか 米紙報道（ＡＦＰ＝時事）",
      "source": "Yahoo!ニュース",
-     "published": "2026-12-22T20:19:45+00:00",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04RHM5dzdHVkZIX2pIaDFPTUN6MVQxdFBoNklpSzl6Vkh2cEFpN3VNTEt0ZGR6UGdiU2tSTTh4SHEwd1BZV1FNNFVUc252eTZla0U2Nm9PSXM0Y3ZGRGo0d01oTl8yMDMyX2RuWUdNN2FVeEFRVUJDdnNLR01WbG8?oc=5"
+     "published": "2026-12-23T05:37:38+00:00",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pbkdKY0F0RWV5cXJQcmtjUGQ2N2ZyRF9sSmVPQTMzSlhUZWU3UW56UnFaRFVxdlRWc1hYcnZBdlllZ21WOFVabThaa04xNl8xTGpGVDJiWVczSVl1MXpSdWFoOFkzbVVNMXJqMVhmQ3l2SU52NW03amdxN09VWmc?oc=5"
     },
     {
-     "title": "エヌビディア、暫定経営チーム設置 危機時に備え＝フアン氏",
-     "source": "Reuters",
-     "published": "2026-12-22T20:15:27+00:00",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01YzhoZ1p1S19VSzlFaHZXcVhsbmdSaVA1a1FXa001RUpKeFNSSU5DX1BYNFZpYXdlRV9HX0FrS3hFN2JxRFl6ZENiSFh0dkd5R2RsZzYxUmh2WkVocDdOYVF6R205d0UyazE5S3plYlEwY0h6ZVdqeXNNMjRvZlE?oc=5"
+     "title": "米インテル、中国で大口受注か AI半導体、エヌビディア代替 報道（時事通信）",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-23T05:33:04+00:00",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZVVJHUnQ2TmdWUGZSNXZONzFVam5JaDdiVVAyZmdTZkJnOUxpQVFJdWhlQmFrN3NDa1ZsZmxTWXdGNWpuaC14cXY1Mlg4VkpKTmp2dkRnb1o4N1hVdHl6NTNMUDdKUWh3ZnVxZkxHRldGQks1aWNsdXpNa282UE0?oc=5"
+    },
+    {
+     "title": "イランのドローンにNVIDIA製半導体、米軍への攻撃に利用",
+     "source": "日本経済新聞",
+     "published": "2026-12-23T03:35:29+00:00",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DVDY3OVhqMVQ0Z1NxWW1FcWN1ZVRfSmk3RkUwRXl0VjVIU2Z0WEpiWE1tc2J5ZVlab1Utd3I3M0pjRjQzUE16dHpBbkFHNUEwN21qRW1MTTF2cWtORHU1WUI4YXh2OWNoaGNOMw?oc=5"
+    },
+    {
+     "title": "イラン無人機からエヌビディア半導体 密輸広範囲に―米報道：時事ドットコム",
+     "source": "時事ドットコム",
+     "published": "2026-12-23T03:02:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlZlk2S2h1Q09kbHNTdkpGM0JMNm5mZHdmRGZNSXh6SjlkZVFkcE5vYkNIZW1qZU5FYjJmenFRQ0xMaDY1anVvRTBSWldVbzFBdXM2eHlSdHFOemtBaHJsSk52VQ?oc=5"
+    },
+    {
+     "title": "「日常化」するAIエージェントセキュリティ課題 NVIDIAとCheck Pointの戦略",
+     "source": "ITmedia",
+     "published": "2026-12-23T01:40:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZEt1dnVjdU1qYVdDNzhuZkFlR3hGZFhzcXNmZWIwNWtLam5fYW5BSkczMy1kbGk4TmZQdHNyMzVYYXcyQWVvZjY0dUgyUEVsZXZ3RExuUFgzalFpbmdpNi11VG9jVEZNbkIzcEdpU0xGQQ?oc=5"
+    },
+    {
+     "title": "米エヌビディアＣＥＯ、業務継続に「暫定執行チーム」 不倫問題で混乱受け",
+     "source": "時事ドットコム",
+     "published": "2026-12-23T01:34:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Ddkx4TElPR1Z5cnVYYVNrdUxqbmFjZFdjejJsSUxKbTdVaFNrb3ZlU3c0UGNmaDkwYlVucVFRSHI4b2d1NG16N285TDhlV2JTdjQ5MkpNUXVNUFFLUElPOGxfWQ?oc=5"
     }
    ]
   },
@@ -324,52 +324,52 @@
    "label": "Microsoft",
    "items": [
     {
-     "title": "マイクロソフト【MSFT】：株価・株式情報",
-     "source": "Yahoo!ファイナンス",
-     "published": "2026-12-22T21:25:39+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxRXBKdmdzSThNRTNZMHdKR2p2ZEo5UDRfUGlwSGNUQzBIcTM0YmxqcEphdFJlclVkMnJONWw0RXdNekJ1TFpNMjhQVV9lYVU?oc=5"
+     "title": "「Microsoft Edge」のタブが眠るまでの時間、2時間から15分への短縮でメモリを節約／「Edge 152」以降でこっそり適用済み",
+     "source": "窓の杜",
+     "published": "2026-12-23T09:15:28+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwUVg5WjBHYkpmcHFNaDI4aUd1VDROaXlnaDU5Z21pNk52dTh1RXBNZFFiSndkSmpta2NidjNrSnRHTF8yTFo5MmxDazdSdzYwUXBtbjl3Ykt3VWZ5U3ZENGtYcFRoNHRh?oc=5"
     },
     {
-     "title": "教員業績管理のMicrosoft 365版にScopus・SciVal連携、論文指標を自動で付加・更新（2027年2月）",
-     "source": "PR TIMES",
-     "published": "2026-12-22T20:30:02+00:00",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rVUNrT3k0aG9YRnNtZHFUa2FtaVBocFRORlN2Q2Q2YWRpVmJLQjh4MXQ4NHZNc1B2MTB2RjdhTVpxemxxdTZiY2E0Z2U0V0hGTW5uazM1RjZfcjkxanFyQkNOQTNndy16VllF?oc=5"
+     "title": "ボッシュ、Microsoft社と協業拡大：音声入力から車両挙動へ、車載AIのさらなる進化を推進",
+     "source": "Digital PR Platform",
+     "published": "2026-12-23T07:29:39+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFA1WDVpNGFxLWF6TG9hbXEta1BpWEVkbkJ6aVhhOUl2amRwaXYzcXVvcjZCNFVZa3l4T1U0WmJ4Sy1wbXM?oc=5"
     },
     {
-     "title": "量子演算「マヨラナ方式」、マイクロソフトが驚きの成果 29年実用化に現実味",
-     "source": "日経クロステック",
-     "published": "2026-12-22T20:00:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54SW5qbUh3WS1iT29ldFk5Q3F5YlBtQWFkS0o5aUhFUlNpTWRhOUxzSkJycjJyNld0a0tGaGZxeVZxZlAyR3hUa1lyQ2FBSEEtYkpSY2JvenNPSktXR1A2TGFqendaTktiYXVpcQ?oc=5"
+     "title": "「PowerToys 0.103」が公開 ～起動などの処理を軽量化、多くの新機能も",
+     "source": "窓の杜",
+     "published": "2026-12-23T07:26:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kd00tOVJkM3BkTy1WUEtxb2wzc3lhS1ZKd0NTZ2FwdEIyRU1sTVp0MUYzVEZNbDc4VGlHVkVSNFJrbGJsT0NWNENCQzRsbmxFTVhhbTY1NzFMdExlcGNoa0RlQm5ZWGlf?oc=5"
     },
     {
-     "title": "その「Microsoft 365」通知は本物？ 4人に1人が間違えかけた偽メール：「詐欺メール」受信者の18.8％が誤クリック",
-     "source": "TechTargetジャパン",
-     "published": "2026-12-22T20:00:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aUUlGRFRpRXNCazBsUXpNMDljWEhtcHgtN1FsUE9LbUVUX0lQbGx6ZmRzd1U2UnV6WHlFZmN4T05FQk5BT3RqRVpaZVNNcWR1SWlnMUJFWng3eG1hbnNELVpGcDduelRqVmVLakVIaWU?oc=5"
+     "title": "Microsoft Copilot、12月31日に移行期限 チャット履歴を残すにはサインインが必要",
+     "source": "マイナビニュース",
+     "published": "2026-12-23T05:44:45+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wZFJud256V1BRS0R2ZDRlOGNCRUtfZWJyQUEtajRpRGZBLXU2MnVtV2dOSldzMTFPLTV6dmtjMWZMbkl4V1kzUUxZa1VTQVBaOTRKek9zSmFhZjdjX3ZkSnFSTDJ1Qlh4?oc=5"
     },
     {
-     "title": "マイクロソフト、Copilotのサインイン期限を12月31日に設定 未対応ならチャット履歴を喪失",
-     "source": "BigGo ファイナンス",
-     "published": "2026-12-22T17:05:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94Ykc2LW5jT25GX0pvZmRzSTdWVTNxZmpadWQyNk9mbTE3c05Ta2ZCNDhJN1ZqM0dQZ3c0Q2tiNnZmT0pURzRybXJ3TnY5bTRqNXFaMGpWLUp1S0ktd3BhNkE1NjdlNXJMQVFRcUhQVjJWOF82?oc=5"
+     "title": "「Windows 12」は2027年も来ない？ PC市場冷え込みの裏で加速するWindows 11の“レガシー排除”（ITmedia PC USER）",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-23T03:00:16+00:00",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92U1g2NW9oY29aMUc5QkRYM09zMUxnbngyWUhqREdhRGVPcEhUUHFpZHVScmthU201TjJzSGQzemsyNGNpUnZONWJzNXNibGxGNEpsNVpEM1FKY3VkaE5RU3R1TlJ1Z1JNaGVNYnpNaUtBZG1hcHRzN3Y1N1hmdU0?oc=5"
     },
     {
-     "title": "マイクロソフト、クリスマス数日前にXboxのサインイン障害を確認、大半のゲームへのアクセスが遮断",
-     "source": "BigGo ファイナンス",
-     "published": "2026-12-22T12:55:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rVE4xd0pleks2Rkhxd21TX1Z0RlEtQU5JMWZYRlZ4WlJkOFBQUmFBRGMteW1hOXptenhEOHdIcnlCT3d5VjhyRzFjUndEZmM5YVRsYUhLTGp1aWpPVkROY0RUSWV0clZZd0tmTjdIbXNGRFE4?oc=5"
+     "title": "Windows 11はメモリ8GBで十分なのか？ MicrosoftのPC宣伝に賛否",
+     "source": "マイナビニュース",
+     "published": "2026-12-23T00:43:51+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qU2xaS1FhWE92YjQzV1F1X0IySXBTWTJfdGNFY3R5UXBLR1E3NUdFZEFVQk4zUGkyajhnbXJ4QzRfR0FiU2hSR0Z4aEZFcEp2UlB0ZFhVa19nZURMWnlBQ29FTFZzYVlR?oc=5"
     },
     {
-     "title": "米国の有権者がデータセンターに反発、グーグルとマイクロソフトが税優遇を放棄し地域福祉を拡充",
-     "source": "BigGo ファイナンス",
-     "published": "2026-12-22T12:25:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wdVNESllxb3N1Y3BvWkRPMjdYQVUzN1R6empmNzFacDM4WjdqWlVtZDVmZi1ONk9jb2d3bmVpankzN1ExQThaOWgxMXk2OVlKOEJSdTFPOUNBdUk3dk5GWDZHVlNEMkVWZXU4R3RHTEpCVDhC?oc=5"
+     "title": "MicrosoftがOpenAIの最上位モデル「GPT-Ada」をAzureに追加 — フロンティアモデル競争の最前線で「通常のアプローチが行き詰まった問題」に挑む長期自律エージェント",
+     "source": "ai.freelance-job.com",
+     "published": "2026-12-22T23:36:52+00:00",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aWllnN2w5TF9VTHVtLVdHOFFwTnVsdko0ei1MWVZFSklFQ3dDejBFdXRMRFZwZ245ZEh5cU92RmlpWW5ocDZ1V0t0UHI4dTFyZlpzSEtvNmsxWDMyd09Fc2VZTkVBN0M3RFA0b3V3?oc=5"
     },
     {
-     "title": "マイクロソフト、Windows 11のタスクマネージャーに不具合を確認：一部PCでCPU速度の表示が固定される",
-     "source": "BigGo ファイナンス",
-     "published": "2026-12-22T10:35:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZT0huN1I4bHFSMkRLNGJvYlowMEU5SFVOVjNzTHpoV2JrLTBGOFhPVW9KNWMzQjd3eDNkT0ZqZjNUMlpUSVA3T1llcHVTaV92MldNdHB6TGtyemRJUU5LLUF4Wkw4ZVBlSjAzVFI4dDJtcXFx?oc=5"
+     "title": "マイクロソフトの障害が全面復旧 丸１日続く、滞留メール処理完了",
+     "source": "山陽新聞",
+     "published": "2026-12-22T21:31:06+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hS1lfLTZtYU8ydXJRZVlKY0hHdHhZbE1zeU5BWml5WlFmSnpreVMyV2NPaXRHNm1ldWRTOHRjOUNrYi1ZZUxrMjNVUFM5RUkwMXhQQzA3Sy1peERLbUZR?oc=5"
     }
    ]
   },
@@ -379,50 +379,50 @@
     {
      "title": "テスラ【TSLA】：株価・株式情報",
      "source": "Yahoo!ファイナンス",
-     "published": "2026-12-22T23:50:06+00:00",
+     "published": "2026-12-23T08:55:08+00:00",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5"
     },
     {
-     "title": "いま輸入車で一番人気なのはテスラ「モデルY」。2026年11月の外国車車種別登録台数はトップ、年間ランキングも1位になる見込み",
-     "source": "スマートモビリティJP",
-     "published": "2026-12-22T21:00:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zRU80Z0RaQVp6bE13WEFPVUVtbDFyX041bXd6UGV6WnVSNHZlNW8wUmkweGVUYXZEQUM0aWNGZzlWQk05XzhyQTVTWHpWbjg?oc=5"
+     "title": "米テスラを死亡事故の遺族が提訴、運転支援が警告せずと主張",
+     "source": "Reuters",
+     "published": "2026-12-23T03:05:18+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa1h0QmZwMTBibXF1bUhpNHlWVXNHQmxBR0VwSEY4QVQwTHpkUGkxMl9oeUtIRExxS2txd3VVbTFObDBBQ1cxeFJRR3FvU09aMDUxWWd0QzlueXFhTGZkZGNGT0drendxWno0dnlYLW5LS2tpZFJRNVR2djVoblhzYU5NcGtscXVyN1E?oc=5"
     },
     {
-     "title": "テスラ、複数のドイツ企業買収に意欲 ヒト型ロボット量産見据え",
-     "source": "日本経済新聞",
-     "published": "2026-12-22T20:00:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQR2tmdjFqVUJXMmtuekxnSUpYQU81OWVESXgtMUdpa2x2M0JfTnJqRFY1RU1td2JnSEo4ZktRbXFnRjBGdmt5T2tsZldNWVpQSFAxell3VmpEdzRHUzIyZXpCOTdLZXU4X2RiXw?oc=5"
+     "title": "#テスラ、FSDが未来だ",
+     "source": "Moomoo",
+     "published": "2026-12-23T02:45:29+00:00",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbS15ZFlCN3VBYjg3NS1Sa2hDeWVOS0V3c2IyTlYxbER2RnVSSXFQZjg0YmFCdTdrVjdSRGRzWW1DZXdseXZJMGhBM0FHLWptSDhNVEtqRU5lSVpKRTRVaWhyYlFiLVFHUnNhc190SmpyZTljVlphc0xWQlBuWnFjNUJjZE1Zbjg?oc=5"
     },
     {
-     "title": "【第5回】3COINSの「スマホ用サブモニター」をテスラのバッテリー温度計にしてみた",
-     "source": "Touch Lab",
-     "published": "2026-12-22T12:21:43+00:00",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5OVA1cF9tSjMzaDdQbWlKdGROWTlDelp1MHQyT2RFVnE3NTI4c0dYTXZKOXVmZ0xTNEpqWGxzZkh1aVU2TVBQcEY0bWtGcm1jRVA5QzduYUFuWkVpS0FGa3ZKejM0aUxYYlloekNNeDk1TmlvYUVIYmVDNFd5UQ?oc=5"
-    },
-    {
-     "title": "スペースXとテスラ、史上最大の合併へ協議進展－12月にも発表か フォトギャラリー | TBS CROSS DIG with Bloomberg",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-22T11:32:31+00:00",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QeHo2WDdpcVJJYXYxbERiVktzM3hlQ2FmM3BKUWtTbVFTWEc1ZkVVOHJ2eTJnYU10djBJak1qU25xU0JLdFJiMGVJZGZ4MmlWZkY4RFl3Y2pQRXFabElHSzlxTGcxVVAzRzJVVHZKQlBaZXdLcVNrOHAwTzk?oc=5"
-    },
-    {
-     "title": "米テスラの波乱の2026年：ロボタクシー急拡大、SpaceX合併交渉決裂、空飛ぶロードスター",
+     "title": "テスラ、オートパイロット作動中の死亡事故で遺族が提訴 検知後に警告も制動もせず",
      "source": "BigGo ファイナンス",
-     "published": "2026-12-22T11:25:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHdGkxYzVxRU5iRXhPWVg1OEFlQkdsdkdTaW5fVDFWR3p2d3dmSmduZ3JORGJuVlpZeWtOUEVCSzVFSy1iV190eUNDTmU3T2hqcDhPejRtMHIxSUxiTjBReDhIYmtsNXJpNUpIQkY3bjdLc0Jm?oc=5"
+     "published": "2026-12-23T02:36:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CcDhSTWJpV25EaTl5U2E5VjBxSmFpTGx0ZXRfUGZiSDNWS1V4TGtEYS11bGp0T1V1MnFlbFgtenMyVVZFN0xxUjBBaEpXdTZSNkctRmRnenptZ1FkRDVlM3pfQVUxUXpIczZZb1ZHUm80UnhJ?oc=5"
     },
     {
-     "title": "ホンダ新ＥＶ、テスラの牙城切り崩す－iPhone匹敵のブランド愛が強み フォトギャラリー | TBS CROSS DIG with Bloomberg",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-22T09:55:09+00:00",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYUhDMFBOX3o2Qk50UnJFRy1LdzluSE5Hbm8xSl9IRmxyMlQwcW5nZWNNUkF3YkI2RndzcHY3eGhoV2hhRkFSbzhDRm9BaHhNczFYZ05DS3BxekFLUk4zeDR5cDB2czRFbGMzSEstamVTamlPeWt4RkxsNi01cEFJQVVfOXk3ZFU?oc=5"
+     "title": "485万円のテスラ「サイバーキャブ」 最初の購入者はどんな人？",
+     "source": "WSJ",
+     "published": "2026-12-23T01:00:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORzR1ekkzRGNGdUJJLXhSdW1NNkdKdUZuRUFkVjExVzllcUtxUkdfLUw0MTY2SGZmVnNoZ0NkSXJnbWhSQlltTWc1Yjc2ZTVYWE1IRFBYOTh1ZWgyZ25ZNkVqOHlEekRlQnlUclNjazB5M1Q5NVpDLVhaN29JTW5sWGpLNHo2WG11bzM5NkV6VWRwcDNSVnB4V1MtN0JQSUo0Z3dNYl93?oc=5"
+    },
+    {
+     "title": "485万円のテスラ「サイバーキャブ」 最初の購入者はどんな人？ | The Wall Street Journal発",
+     "source": "ダイヤモンド・オンライン",
+     "published": "2026-12-23T01:00:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hblhnbnZEMlg5Q2lrVDlUX2JEUFkwNFowYl9sXzJqVXdjcGhqdkJJVUpKak5BUFBzQW1WcHl6dUhhZ3NDXzdjVDcwbjY?oc=5"
     },
     {
      "title": "テスラのサイバートラック、中古価格急騰－生産終了の発表で希少価値 フォトギャラリー | TBS CROSS DIG with Bloomberg",
      "source": "TBS NEWS DIG",
-     "published": "2026-12-22T08:28:21+00:00",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zY05oeng1MUdsLVViMUg1UjBMeGJUU2lSYXduNFpyTE0xZ18ycW9EeW1QTFpWV0ItV0hGempuak05QnRXeTZqV2N3aTFLV3RNeW5IOHViVUxDaGFpbXBhdmtaQ2V5d2NfQlJMa2JVRk5nOGNlaHY5VXR5cFI?oc=5"
+     "published": "2026-12-23T00:11:14+00:00",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOXZxckZpQWVSVy03UlNaUjhhUjdSY2didFk0QjZWczY3ZGdqZVN0MDNnTjNka3RlTWxKWVpiamZMMVpSRWFYb0FRb25SSEZVaU5EY21oNy03NlF2S19qSWJBcTloMS1zUWpiRlpkejhhbkdKMVhSWGplMzRFaGpGOE5lMlJBeEE?oc=5"
+    },
+    {
+     "title": "トヨタのカローラも負けるわけだ…テスラ「Model Y」に5日間乗ってわかった“世界一売れる理由” (ダイヤモンド・オンライン)",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-22T23:53:55+00:00",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQllRWXdJaVBxMjRPbGJ5YmVSd3RTLWc0Mi1lZFhDTGl0RWY5SjFtcTYtamtDNWY2SVgzanZvVmtGcVV0Nks1YjM1VVduVm5xTDBMNUdjbDVBVlFJeFlBRWZSX0VFOWVoMjhWeTl3ZDBwWW4ya1dIUnF0NXNTNzZKOFhKVWsyX3JvQnZfOUh3?oc=5"
     }
    ]
   },
@@ -434,6 +434,24 @@
      "source": "Moomoo",
      "published": "2026-12-22T15:38:02+00:00",
      "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxNcEhfSW1qVWoxUDRReHVGSk1kQkhjNkloM3dsei1VU1RNa25IUnhndUNfcTRNaG42elY0YW9Wc2RjZ1NyVEJwendycU9wOUF5RHlwYy03TzlIU25zRjY1VGhhYUZJOFFLRkgwbnZ0eGhwc2ZKZWI5YVJMRHNacm1IUkxsdGJUSnp5c0VqbURaMUhIa245cHdkdFQzM3RMZjdCdV9CTEdNaEllUXVkSEIyQTc4Rzc2RmVhQ01UM1RhZWVMcS1rOHpMZVo4ZS1oY1JxUkpxSGFSVXNiWm9QUjd1M0ZiMXUxa1NMdmRBU2Y4bTBPMWdnQ1lCck14QUxmTU5ObFFNUlcwc0J6N1JRemlKcGh0dnZZblpPWXhUajN4ZnNkaXhfTDE0YUhZTDhneURsWmZVeExEemJ2Wk1KTG9vaVdXWkhTTm03d3B1LVg5Vkk0dlV4N2haOEFLektUNEVqczJ3NkhUSmRkN2dkTmUzM1UwRWdHS1cyWW5Ub3VfaW1ubE5UN0s2eVJiMXE5d2pNbFNZdlFNQzZnajA4ZjF3XzFlMVg?oc=5"
+    },
+    {
+     "title": "$Direxion デイリー 半導体株 ブル 3倍 ETF (SOXL.US)$ 戻ってきた？",
+     "source": "Moomoo",
+     "published": "2026-12-22T08:00:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxOODNxcDZMN3BHS2h2SVBVZ1J4SFFseFZsMkQ4cXQ3c090eG9MNjFkaXhSZElhdW8xczNMTTU4T2NqRFhSaDJuSTROTTJ3RHl4NVNlY3Rwb01qSExHMVR6TnBYRUdMcnVOY3AxNlJ4TDEyemNOVlhDTnRZT29ldkV3N1AzeFI5dkNxbERnR01PVHB0YWVIbmJTaUdnWnR6TmF5cFc2QkhVZ2NHODlVT0NoX2VKU0FGdExPT2FlZl9OaE5pWndlWHRKZ3FlS24xWGtkbGVwaUkyWmgxNG9hbHpXdVZhNlJDV1k2RHZUUkNJS1lsWXJhbW5GWTZjdnFyWlJkMkdwMUFONzZ6SlVUMjhmZDAyRml4T3c3cXVoOWRERTJZT1VlSjFNd0s3amNZOUk5M0twSkVWOVFDX3h3al9MU0NqMXN5cnlRQnN6Sl9yWG4yZmJhaldvem05czNQM1JSTzljZlJRX0Vmd0JMbUdBdjdqeE95REZ3S3NVNlN3MEduR0F2SFAwdnl1VjU1cDd5eUN0clVkYzFTT2w2X2hleE50TkNKZkFiVDNlOVBqLW5ZQ1ppNmdVRkotOGd5eFByV3B6aGNDeUJlZ0Ixbm9aa3QtdnJETGtyeGc?oc=5"
+    },
+    {
+     "title": "$Direxion デイリー 半導体株 ブル 3倍 ETF (SOXL.US)$ 反発力は弱い。",
+     "source": "Moomoo",
+     "published": "2026-12-22T04:28:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNVHdvOGdrT29IUWRtc0RPamY0MzhLenJPZ0NQQ1NaelkwODFrUjluNUhfaFMyNzN3NzdUVVJ6Q2U4d3NPRTRwMkE3UC1XMi1xWjJ2VEFsbzVLaDk1RGFEbVJtb042T1ltUVpsVkFSWi1Zdml1VUxoOUtPVlhoNFYtRVBENnRrcm5JMVFyd0xoNmhadkVWNnl0U3dSdDZ4WEFueGxrS2hBV3RTQkw5M2J5a0hISWFXWmNQdk9KdnhTeHlsRTQtMHNqTkRhWDlkVlhzVFMzZ1VFLV9DbVZfYXdaV1RyUnV0cXNJRE1tM0pydTZkNm5fVXFNcmprcWFEZ3ZkdklpY1I1Vm9IUHFvbGFkOVA2WWNwYzAxYWhDSm1JRlV5eXhoZ01CUmt2NzdwYmNKRkpBTElMUDdTMmRHVUtSWWxwZHBndlZFcld4WU5pY09VeGFqLVR4VTE3ejM4WDRCYmlDbTFteDR6dFduTDB2S3M2YUFjN211aTY2LTlDTEpEa0VfNlpnZ1dRQXlHZE1YaUMzdHUzRTFENFg4dk00Z1otYnd4VXpzel9iMEdGODdmZkR5UmdJUTVfSEd4ZTVubW5iTGRMZ1o5VDBHTlBUTjBaZGEzeE1sUkZOZ1R3?oc=5"
+    },
+    {
+     "title": "nio@今は庶民 (@nio04331578) on X",
+     "source": "Howl.link",
+     "published": "2026-12-21T23:26:14+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBwendXVWp2aDRJbWtrREwzNldGSmRlTEVHcTkta0Jyam9FMWw3SVpxZVVsQjNna1dwQjdv?oc=5"
     },
     {
      "title": "$Direxion デイリー 半導体株 ブル 3倍 ETF (SOXL.US)$ この後、チャートはこんな感じになるでしょうか？",
@@ -458,30 +476,18 @@
      "source": "BigGo ファイナンス",
      "published": "2026-12-21T08:25:00+00:00",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KcFA2dE1jaWRPaDNwWXBBamM3OGRRWmctSFc0Q3Y0VVFjdFA4eHdWZEx4RjdsS2tQRmR2ZHllYThNY1ltY0Q1VkNWcjF1RUxlQlRlLXlKZWJiRWhOTmVMSlo4NzFtQkFUWVMyRTJFeTE5eTlY?oc=5"
-    },
-    {
-     "title": "Bybit、NVDA・SOXL・MU・ANTが対象の新たなトークン取引コンテストを発表",
-     "source": "Traders Union",
-     "published": "2026-12-21T08:02:35+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRUJCVGxYTmp6WGRHUjZ4cGN0WW5GaHZ1Sm5xdC1HZFpqTW53TDRWTjZxZzBfN0hwZG05bVFUSW9rVEZPbU03TkNiSlk4VlM3XzNrVFUxR1FIYklISkJFYkVnRzd2VDhldlprZnF1SzFWVzZzZVZoWGtmVDU3dGhqaldoc1hNTFFoNk5mbTF6RGNXY2ZEdGprdGltbUY1SWoyTkE?oc=5"
-    },
-    {
-     "title": "SOXLに留まっておくべきだった",
-     "source": "Moomoo",
-     "published": "2026-12-21T08:00:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNHBCRXRpdUF3YU1NMjNtdFVvS1JfN2Z0UURVVVJPZnFKck4zb3ZJZ1RJNEV4OTZFMlQ0bXEtbnJFc1NLNzNIX1ZnQ2lHd0N2a3dBUTBqU0lQMlFRUjNacFplRTEyZkJjRlFScmpHOGhiSl9ZZWdTT2lYdXNFZHBsc3hOYlhpZw?oc=5"
-    },
-    {
-     "title": "どなたかここで買ってくれて、暴落させてくれませんか？そうすればまた安値で買い直せるので。お願いします。",
-     "source": "Moomoo",
-     "published": "2026-12-21T05:43:19+00:00",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnFTZHlaYXlSZDV4VnNTenRxem9vTkcwcDNLTXJKSmN0a0JaYlFTNGJkNUdjcGpKeWxxZFpJSlEtMkxObTNPRVZsSUdidF9JRmt1ZXFmckxjc2ZOc1dDUUk4cXM4Y0FKOXg1b09tMTc0MS16ZnNxNWJKVy11Z1dIbjcxdlpVc1FDQWZTOWpOLTdyUDdmdVZPUl9jcGl0Qkt0X05GeER3?oc=5"
     }
    ]
   },
   "DAL": {
    "label": "デルタ航空",
    "items": [
+    {
+     "title": "【2026年12月現在】燃油サーチャージ｜航空会社別一覧 料金のご案内",
+     "source": "日本橋夢屋",
+     "published": "2026-12-23T04:09:38+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Fc052ckQzQTVfdjAySm5teTJmVzloaFBsaWNRN2RCazd1cUJtal81TDh1dkVhZm1Bbkp4cEJ5WEZMR0xEOWFVUUVhQmZfTk9IT09yQkgtUVEtUQ?oc=5"
+    },
     {
      "title": "旅慣れた人ほど選ぶ、デルタ航空のハワイ旅 ビジネスクラス「デルタ・ワン」で、 ワンランク上のフライトを",
      "source": "家庭画報",
@@ -499,12 +505,6 @@
      "source": "TIKR.com",
      "published": "2026-12-22T12:45:00+00:00",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMG5CUmo5ZkdRMnpJQlJGQ3BPLUVnR3hrT1AyTlJ6Um1xZUdiZUc4bEJsOUxhb19zaW5vMmstUUFPUGFGeVA5Y3dFdVN1bnY2NXA1MHI5UHprcmpDQTNfX0FYYjFkUEVvR3JSZkplUjlieU93VnpwZ1NYSnJGWDNLa1FjazFCN19MZjN4Q1ctUzd6cC1ldG5EY1FjVDFSNGpBaGN0eHE1M29zeEtCNm1fRw?oc=5"
-    },
-    {
-     "title": "【2026年12月現在】燃油サーチャージ｜航空会社別一覧 料金のご案内",
-     "source": "日本橋夢屋",
-     "published": "2026-12-22T01:41:22+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Fc052ckQzQTVfdjAySm5teTJmVzloaFBsaWNRN2RCazd1cUJtal81TDh1dkVhZm1Bbkp4cEJ5WEZMR0xEOWFVUUVhQmZfTk9IT09yQkgtUVEtUQ?oc=5"
     },
     {
      "title": "バークシャー、デルタ航空株を490億円買い増し、保有比率10%超に",
@@ -589,8 +589,14 @@
    "label": "オクロ",
    "items": [
     {
+     "title": "$オクロ (OKLO.US)$ 詐欺案件、高値から90%暴落。",
+     "source": "Moomoo",
+     "published": "2026-12-23T02:43:07+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPT0NhcDhtVk0xMUJtU3VncXhLNmFxakstRGl5cTUwcXJCZGR6OWtpTTNTMmw5WXIycnhTWmZZT3ZiNFcxV2tsM3JCNU16d2VxNGRIZkxGSDFIYkhPY1pydlhQMl9HNEpGRUYtd3d1Vk9TbUJubnJJZnpocm1kTTEzZHB0QmJpaEN2U2Yxd0gzeURhRHBWQWtBRG1kRjhXOWN2bTAzOGI0SkplMlVTM2trclU5VHRqYk1oT3NZNXJrQXVfOVo0WUM4YmNGQl9jRlkyT2wtWmhhWFFYbjdmTTQzbVdlZHJub2x3NnBOeTJEaG5tS2gzU2UyUmE2aEdpSzY1NC13Z0NXdWlOMU13NHBVdUlCWmxUN3k4WlBhWWFVM0Zha0lQUG5wdmVhY0EwbnkwVmhuYnRwYThnLWRVbmN3cTNSU2x4WmNoTmpydlZjR2k1NDl2Vmw4U1l0U1RUY3VtZG5UcGdGWGVBWlZGVUZJWGduVE92TWNm?oc=5"
+    },
+    {
      "title": "AI相場の勝ち組から一転、原子力株90%急落－データセンター失速懸念",
-     "source": "Bloomberg.com",
+     "source": "Bloomberg",
      "published": "2026-12-22T23:16:04+00:00",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5adFlmbG51NDZuSGphZUYxRXRsOUVzY3c3VnNiV3daV2dKT1I3amE1dWthMi13cXVuOGgxQkt0UDdLYVBZMGhRR2pmdXRSeGk2OXJBRjlsaERtN2NNb2pQRXBHakZzMTRURE1ISTFBTmlOcmNfRUww?oc=5"
     },
@@ -599,6 +605,12 @@
      "source": "Yahoo!ファイナンス",
      "published": "2026-12-22T14:50:06+00:00",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45SFlwakxoMHdJYmhHeEw1d1VSOHBPeWtYaXQwNWJsZjVaTWlfNW15MmVQcFVrTDhqNGgtcEItZmVMUXQ1THVhRTZzZzlRWWc?oc=5"
+    },
+    {
+     "title": "【オクロ・オプション取引が活況】12月21日に取引高5.86万枚、未決済建玉72.49万枚",
+     "source": "Moomoo",
+     "published": "2026-12-21T21:30:01+00:00",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMUNCRW9iUUVwSm1zbmdQTVpaeXliUnRNendSazFuSUJjMTA0Z3BtcTZvSlZYc1dXR3JraWNNTEw5aThDNGxGRXZUZUYtMkk5blNBQ0l3WXRmVElGM2ZqVjVmbEotTnFJdmJqVlJSMGtNU0RMeVItdnlOOGliNzhjb2ZIeDB5V0tiTUd0ME1hZjI2NnpXSnhFMWYzSVhKeGtja3hMZ1c0cw?oc=5"
     },
     {
      "title": "Oklo Rises 4%, NuScale Up 0.5% as Amazon Backs 12-Reactor X-energy Plant at Vistra’s Beaver Valley",
@@ -623,18 +635,6 @@
      "source": "TIKR.com",
      "published": "2026-12-19T16:19:43+00:00",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaHBpdXdVR3RpNk9ibmRsY2txTmNXNk42emdaREE5UDdjd3lmMEhfRXNxYlBidzFEMTdXcHVOYjhUOWhQSFdDVmltX1lHM0NMWmxzZXFKUS1aUS1SaTZqY1FsZXN5bkVxUzJmSjN4THFEVVc4NW5rYUltWG50SGRvVjBLTUY?oc=5"
-    },
-    {
-     "title": "米オクロ、ライトブリッジとの核燃料提携を2029年まで拡大 株価上昇",
-     "source": "BigGo ファイナンス",
-     "published": "2026-12-17T15:25:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Ec2czaklPbDUwakMxWjJQY25oMHlPdk5SVmgtejBDQWVmb0xXZ19YZV96QWtxdVk1TXdEU0tpS2ZjWjlhd245dG4wWXJQT0pEcGNSeGtBaEVveEtDazFVLUxLS25sTHBWc1BQVExtVXc2ckZX?oc=5"
-    },
-    {
-     "title": "OkloとLightbridge、核燃料供給とリサイクル探求のため協力関係を拡大",
-     "source": "Moomoo",
-     "published": "2026-12-17T14:10:39+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS05YR2ZJSFdsYXU2U1FjaDU2QUJTdGx3WDVhbG1tYXpBUzA0Ul9aSVBvbi1qUElMX0lZREFhQ3pmNG93b09rNkVwMVhRTjRlMkVMZEpHd1B0czBBeUIzakI2WEZXTU55dF9sMmNKTk81SjhZdHI1VDZUeV80b2JwZHhHMEN5YmpQTGtTcXlUTmJGMndSV3hud0sxOURwSUNTaWJuaDNaMzllNVRpMFlOZ25ka0lJeWpjU0pR?oc=5"
     }
    ]
   },
@@ -642,58 +642,88 @@
    "label": "スペースX",
    "items": [
     {
-     "title": "スペースX、宇宙船スターシップを発射台で「キャッチ」 ブースターと合わせ完全回収に初成功",
-     "source": "CNN.co.jp",
-     "published": "2026-12-23T00:46:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2Vmp6REF2NlBJZHlIbXA5QkRnUGNIQmZ5NlRtS0ZPeXd0eEMwb05HU1k3NFNZZlR3eUpMNjdHeDN5QldsOWMyTmgtaENWY18yOWotNw?oc=5"
+     "title": "娘にスペースX株が2株届いた！ 米国の「トランプ口座」から学ぶ、日本の投資家にも役立つ「税金の先送り」と長期投資",
+     "source": "ダイヤモンド・オンライン",
+     "published": "2026-12-23T08:00:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MZE1GYzhGMzRrRms1QXc2NjdBb2o4LXFCQVltckk1LWZRem1kdXEwWlVEV3o0VHdZdENUdVUyVXFkVF82SmdnNmNpMHZKVXBscjRn?oc=5"
     },
     {
-     "title": "アイブズ氏、スターシップ回収成功でSpaceX目標株価を250ドルに引き上げ―AI計算基盤ストーリーが再構築",
-     "source": "BigGo ファイナンス",
-     "published": "2026-12-23T00:35:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jQ01BQzBXWi0zTHNzSkk3ckxpaS1QekxYU1hDWTJ2dUIxcklkR1JzN0l5VjF1SU8xelFQekdSM0xGMW5RMTZKb3hjVHY1a1Y2T0QyOG9aYndmenNfa3UxYVV4ODhiNzVpSnpZR01mdmZUNDNQ?oc=5"
-    },
-    {
-     "title": "スペースX株が高い、米時間外取引で 世界初ロケット完全回収に成功",
-     "source": "日本経済新聞",
-     "published": "2026-12-23T00:21:53+00:00",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11REg3WnplTk15eGtoWWVlMmJpRVlnY3N2UG50MTNCSFZQSnN1d2NWLVlaR20wUEYyUkRhUGE5UXBGLXhpa2NhZlNvRG42Q251aGc3M1Q1c0thdjZmUWNEZWE4U09SMm5kSm5vVg?oc=5"
-    },
-    {
-     "title": "スペースX、スターシップ全体の回収に初成功－完全再利用へ前進",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-23T00:21:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wV3pid1BhTHdJVk9ZaFNfNjFvbXlHNk9fT0VjWWRqODhFMlVVSllBRVBzMWQ2QW5NSlB3UWs2U29UWFZtNUF6eTFqZGYwQXBURjhiR3owUkZWS0kyUmVDNkg0N19VMVU?oc=5"
-    },
-    {
-     "title": "SpaceXのStarship、船体も発射場でキャッチし軌道ロケット初の完全回収 宇宙に約22時間滞在して帰還（テクノエッジ）",
+     "title": "米スペースX ロケット完全回収に初成功（ABEMA TIMES）",
      "source": "Yahoo!ニュース",
-     "published": "2026-12-23T00:06:09+00:00",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nNk1EaUkyUnVBOEpLTXZpRkt0Y3hfYTNsRXB4SVJjVXVwZ0tTTURjWmpYY2hoVUJxZjhRZ05jWF9Ea1NzM2RqMUhvcnVBQnE0Q01NbFZhbU9qTTBiYlk1aTBQVU81bVFKNTc1WFFubDA4cTF3RnhodWVTNE04Zkk?oc=5"
+     "published": "2026-12-23T06:36:17+00:00",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UUlNzUjlWX1Z3OXZTWlBfSTU0b003N25wa1NhS2RQak5VVWJsX1F1cEN1cUxuVmk1ZnRhdzFCTDhzN19wOGloVWYzWWxzUXk0Nm1WQXNSVldwamdfd0Z3dGtkUGx1eFZRUzM0OUcxMUhfOEdEQmVPdUdnNm8xSWc?oc=5"
     },
     {
-     "title": "スペースX、大型宇宙船「スターシップ」完全回収に成功 再利用でコスト削減へ",
-     "source": "産経ニュース",
-     "published": "2026-12-22T23:48:47+00:00",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VLUNSOFNxU0lFYlgwdHUzZVRlMkdYRElzZWpRLVBpRDd4cjRxbXZmRmhCb0dRNzBVX1p6MmlzRFBVWHQ0VjFVMzBXVlpJdTFIaTA2d2p6SWhUNFlMU3pucDJXYkYxZ2lzWUE5RWpWRW5LRGpzZ2c?oc=5"
+     "title": "【世界初成功】スペースXのロケット 下段ブースターと上段宇宙船を両方回収 「完全再利用」に向け大きな前進",
+     "source": "日テレNEWS NNN",
+     "published": "2026-12-23T05:35:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZThLYnB1dTJraUcxWHUzbTZvSmlZdTlqaWU3eHRxSXVydUpOSHdISkh0RXZuaVN4OGIxbERUdnlTQ19JU1BLU0o4YktuSWkwdWQwakdmZzF0a3hGa0FMN0ZlWTlSaHoxbFJOT2hlM000WnJVcjRTQkRuNWdRd096cnRrTVE?oc=5"
     },
     {
-     "title": "SpaceX、「スターシップ」の全段回収に初成功 再び宇宙へ飛ばし「完全再使用」を実証へ",
-     "source": "CNET Japan",
-     "published": "2026-12-22T23:32:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lcHdSdGhtWFlwbjhDVU9fRmF4MUtXX0hjaVNhQ0hxdWlrdDRreTVRalFYWEpBZzV3amFncnFSN2tUX2Zvbm1oaTdlQjlxaDZiU0E?oc=5"
+     "title": "米SpaceX、「スターシップ」の第16回飛行試験に成功 世界初となるロケット第1段・2段の回収を実現",
+     "source": "SPACE Media",
+     "published": "2026-12-23T04:58:50+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE56VXZ3RDRpOG95S0wtaXdzYXc5WjJkc0FQelV6RDB4TmtUclJYaXB5X2ZhamZndEpfOWVIWnNFcmJLU2tKOVI4?oc=5"
     },
     {
-     "title": "米スペースX、テキサス州の発射台で史上初の「ダブルキャッチ」成功 スターシップ全システムを回収",
-     "source": "BigGo ファイナンス",
-     "published": "2026-12-22T22:35:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wdjVpVjFpT1dYMU0wdzhsZ2ZPb0xUWGw4c1M3ZGZoRDVCRmhKdlRkTFlkaDUtSUFtY1RhcXUyZGdqcVMwQVFxNkVtSlVtMTA3Y2VWdjlSc3kxZEVjc2hqOU5fRW85Um50V3owZ25Qd3FRa250?oc=5"
+     "title": "スペース・エクスプロレーション・テクノロジーズ【SPCX】：株価・株式情報",
+     "source": "Yahoo!ファイナンス",
+     "published": "2026-12-23T04:49:15+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TNlQzZEhOT2NLUzlIZ1lRejMzX09oV3hCaXNlRVNlemFIVFRQX2xzbHFMQkVlUEhLakxaZzRObGRRRTN1LUhfWXJmQmw2MHc?oc=5"
+    },
+    {
+     "title": "SpaceX、初の「宇宙船キャッチ」に成功 完全再利用へ前進",
+     "source": "Impress Watch",
+     "published": "2026-12-23T03:44:01+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iSi1JMFdVZlZaaS15RTRHRDNSbGlqR3VidElCTm9WRm5TTzl6WmNVVzhMWlV6VU9yNlpjV0hMcVVGMENzVXJCbjItRUlwakJBRDdKQ01vUVB5MzZtZVg5aHRTOU8?oc=5"
+    },
+    {
+     "title": "スペースＸ、軌道ロケット完全回収に初成功 「スターシップ」がテキサス着陸",
+     "source": "Reuters",
+     "published": "2026-12-23T03:15:46+00:00",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZWJjS2V0TnpCVVZ0c2FILXgtdjFpY0NyNTh2cGl3REpid0RZTGJIcDBXclFWQU83YkdyQVE2V185RVFfN1EwS1k1RHRJYXZfT201YlNBckZUb0JqZG5VV3p5RjBkSDJwREp2VllBT1JTX1pLSGVGR2VmZDVsM1FXYm9YMW00dlFuS2t4SEhCbWp6UQ?oc=5"
+    },
+    {
+     "title": "スペースX、ロケット1段目と2段目の回収に史上初めて成功…再利用の道開いた（中央日報日本語版）",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-23T03:04:20+00:00",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4teUNFSDQybmRMQXZqM1VDSGpQRlNGMFlSdmpKbVVQYjQ5OTJwWnM1bEVoMUwzcmRzVmx4ck40M21Bdm9qM3BER1pXNW91QWhQclpqYUhicVNZV3ZNWHF5LUVfeXVWeW1KUEN1SzMtbUhfenZoWGQyS2dEb1lJOGM?oc=5"
     }
    ]
   },
   "CRWD": {
    "label": "クラウドストライク",
    "items": [
+    {
+     "title": "AIサイバー攻撃が91倍に急増、米国株に「ビッグ・ペーパー」レトロ相場が到来：Xeroxが1日で43%急騰",
+     "source": "BigGo ファイナンス",
+     "published": "2026-12-23T07:35:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DQ2U5NHpnbFBibFU1OS1IVUgwOHRxejRiWm9fV0p1Zkh2VE83eTd5Yl9sLXhvMVgyUXItajRpUlQ2Y0ZSaHdGTWhHNjMwVV8xOWg0a2N1ZGQ5TWhsbFBSbVU3U1psOXFLcGZqZS03eGxRVC1G?oc=5"
+    },
+    {
+     "title": "AI活用のサイバー攻撃が世界で急増、防御担う企業は対応に限界",
+     "source": "Bloomberg.com",
+     "published": "2026-12-23T07:00:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNVRwTTZGLVdoN3ZXNkRZZWo1RkJ4QTBmT1pseHB4THN6czJxeFpaZnBodWJzUmJZT25paVRER0xTNExuVlFTRXpDVVNva1dJUEdSVENDRmNfMWRjRHZIN0NfUmlOSzctN3p3bjBzTzljYkpuTTJLTG9RQVRhanRrWVotVzd6YVhzbEdfbmhR?oc=5"
+    },
+    {
+     "title": "AIサイバー攻撃が急増、セキュリティー大手に警鐘 2027年のAIセキュリティー支出は583億ドルへ",
+     "source": "BigGo ファイナンス",
+     "published": "2026-12-23T03:25:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GeXB6YW1kMzJOem1kQmFvRGhKVnVtQWkwVm1Db3BucFVRWWpKTVlqbmNlajBMeVB4ZHl5MV9GYm51Z0RId21fN2UtUV83bDQyV2d0N0ljMy12V2ZvT1FIQ0hYLVMtcUZIQ1J5M2l4S08tT1Nj?oc=5"
+    },
+    {
+     "title": "焦点：今年のＭ＆Ａ、大型案件がけん引 ＡＩシフトや財務健全性が支え",
+     "source": "Reuters",
+     "published": "2026-12-23T03:22:28+00:00",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN1RZOXpNRzN5cGJ1V1h0Y25zSHdYR2k5dkctbDJiVWVyTTR5SkpHWURuRU1pNE9EdDI1ajBxUEQtUTR0aXQ1T3ZheUFaYjVaZEhLSEJzOVFqWUtpeWVJYTNyUlBSYUVydHd3MnJPVW4wUTZiMTU2a1RRdzhPOW1zWnpZY3Y1QQ?oc=5"
+    },
+    {
+     "title": "Samsung Asset ManagementのKODEX米国AIエージェント・アクティブ、Meta・Anthropicに42.55%を集中組入",
+     "source": "BigGo ファイナンス",
+     "published": "2026-12-23T01:56:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nZzZrYWQyU0ZlZE9oNVNqVGE3WkpSbUJ1RTdoeEFnQm1XUUw3S0I4NnV5ZHU4eU45cktqVUVWckZVVG5SSXJMdG9FX0FJVjNTeHVKb2UtcEZzVzROdU83b0xWdlliMGY5QkRKM3Zmb2R5aG1f?oc=5"
+    },
     {
      "title": "米ゼロックス株、5営業日で56%急騰 AI駆動のサイバー攻撃でオフライン紙バックアップ需要が再燃",
      "source": "BigGo ファイナンス",
@@ -707,40 +737,10 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qR2xQVmJFTXJOSDlhOTVpZGlsSk1sVmdTT2VmanhNbVN4MmZpZER4LXdVczhzdXJwLU9lU1dCNk5vX3l0TmxVYXNVVFZxNlVXNUJabkRuaGZzZ2hqLWFWdS12VEtCT2xsVEV0ajRTUWY3ejVQ?oc=5"
     },
     {
-     "title": "クラウドストライク、新設の2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems（ISOC）と2026 Gartner® Magic Quadrant™ for SIEMでリーダーの1社に選出",
-     "source": "CrowdStrike",
-     "published": "2026-12-22T14:29:36+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOb0hfVE5ZZTAxa2U4S1BjaW43WkZBMFRkVUhkRzBxdThDY3lEUi1Za3gxTVVJM0VqcUFUeHkxTmE5NkpvQnJrdHh6c3JoOFFUN1hEZHBvX2wtemFHMncwYXZGNTBwU0h0Z0J6ekpVOXlmdGVzVGlhdW8yV3VkTVdqUXhwMHNhOUprd0d4YzQzN3ZQdXZxWkFEd05ZbEpoRlo3V0xNZm9CTUM3bjlFd2dVOHZScUJCNFVKMXJWQWtVY2VCcWFvT1piQWRrT204aWJVUEI4ak4wMnVtY1dBRzZaS1Nxc3VXMEs5d3gwVzlMMA?oc=5"
-    },
-    {
-     "title": "Opinion: Cyber Spending Could Be Headed for “a Permanent Step Change.” Time to Buy Palo Alto?",
-     "source": "TIKR.com",
-     "published": "2026-12-22T12:51:42+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVRvVmQ1bjFXSndUT2dTc3JvaUx0VllTd1dJcWt2TEwzMG42TDNKS2QxNUdndVlVTWNsdkFIOTNILVJUNnVsN2p6MV94V2Q5eEFUajdQUW5HYXVnWkxTbWR4emoxNGRyYmx6dFlYZ1U3Q2tDRkNTUk9RUENyZnFBUHFfUXJNU2t1eXY1NjNqcWpENXpVNkhZTWV0NllhZHdhbktkeWw2Z2daOTdBeURVMnVvZFVxejlC?oc=5"
-    },
-    {
-     "title": "“We’re Living on Borrowed Time,” Warns Microsoft President Brad Smith. AI Hackers Hit Nearly 80 Other Agencies After Microsoft Flaw",
-     "source": "TIKR.com",
-     "published": "2026-12-22T12:51:42+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbVA3VndtOXBXNzh4NG1qRUZOa19RR3lPNW9ma3c1SnFGLVdEYlR3M05rdl9neHRSX0xJMWExa0o4T0QtUXZiX1h0OTVEb0k4VllxTkZtYXVHVVhwbEdWZTBCbno4aWdtVnYwUXU5NkZTdlFmOXNKd0NtMkt0dng2YVo5cENtdmJWVUdBMnJ5LXJOeUNHbndtUkp0eC1PNHFRM3F5MnQ5WlVucEp5V0pEYXp2VzVJLXlaSnNDZFdjd1FwS2JqVW5KUW1rdWpveHRDeC1ydE5nU3hwRll6NGE2QnBhcURpUENjTWo0?oc=5"
-    },
-    {
-     "title": "アンラボ、エンドポイントセキュリティ分野で「Frost Radar 2026」に初選出 AI懸念でセクター全体が急騰",
-     "source": "BigGo ファイナンス",
-     "published": "2026-12-22T03:36:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lY2JyVFRUZlVGQ3d3Q09QNlBVblUzazVaMVZveXNNVEVxOFI1d21qOEFuVjdsNGlSdmoydndWOU1ndE9IQ1NaQ0lTQ0Z0N0YyeXhxWldnZll2TllaWmdIaDdwbVZjZEUzVWpuNnRYQloySnQx?oc=5"
-    },
-    {
-     "title": "「説明できないAIは使えない」 クラウドストライク、2027年のサイバーセキュリティ業界予測を発表",
-     "source": "ITmedia",
-     "published": "2026-12-22T02:00:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWdnlxbHNuUkUtaDlvQ0syWS10VjZzeFR3OFpQQ2p0WEVISmVfY2VpYTZHZ0pSUUwxYnpYb0dEM0Y3UFhBY2ltWmNORXRWTThzSWF2NUhQcWtWSTZ5NVpkRC05aE5jSlBMQnhuRHd6UDN0Zw?oc=5"
-    },
-    {
-     "title": "CrowdStrikeによるZscaler買収：株式に関する注記であり、CVEではない",
-     "source": "OrcaRouter",
-     "published": "2026-12-22T01:52:11+00:00",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM2wxWVBKZmVQajdnbEZrSTIzVmxhNXRiZ2w2MDR6SDF3T3dGTWFFOXJvb3p3LV9kN0hJWjVKVWpzWThUd1RKQ1pwclJIYlRINjRfckFYT3dCT0hZY3k5S0p0cjdtNE1zZHl1UDk0SGhFX3UtX0RIS0VBaVJleDhCakI5X1Q0a3oxYm04aVozTk9WMTYyY2VHell0Y2tONDNkY3dmZ3F2NA?oc=5"
+     "title": "米国のサイバーセキュリティ株が下落、Cloudflareが2.59%下落",
+     "source": "KuCoin",
+     "published": "2026-12-22T15:16:31+00:00",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMm1vM09xSnM2b2VDOVdJMUR2SnVQa2FpR0hYMnVxTEhjX1pwQ1FQZjhCU2F2ZlV2TmFsWkM0TEtJLXQtOTlub0Ztd1l2REFoLTctSVZGUTRvMVdZR3NRVDBxTHR3OGplT1dkVF93M1Y4am1aMzhzcVZ3NFRoUVdya1FVN1Z5aVJBZ2VnYkg3d25Eak9R?oc=5"
     }
    ]
   },
@@ -748,10 +748,28 @@
    "label": "パロアルトネットワークス",
    "items": [
     {
+     "title": "AIサイバー攻撃が急増、セキュリティー大手に警鐘 2027年のAIセキュリティー支出は583億ドルへ",
+     "source": "BigGo ファイナンス",
+     "published": "2026-12-23T03:25:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GeXB6YW1kMzJOem1kQmFvRGhKVnVtQWkwVm1Db3BucFVRWWpKTVlqbmNlajBMeVB4ZHl5MV9GYm51Z0RId21fN2UtUV83bDQyV2d0N0ljMy12V2ZvT1FIQ0hYLVMtcUZIQ1J5M2l4S08tT1Nj?oc=5"
+    },
+    {
+     "title": "Samsung Asset ManagementのKODEX米国AIエージェント・アクティブ、Meta・Anthropicに42.55%を集中組入",
+     "source": "BigGo ファイナンス",
+     "published": "2026-12-23T01:56:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nZzZrYWQyU0ZlZE9oNVNqVGE3WkpSbUJ1RTdoeEFnQm1XUUw3S0I4NnV5ZHU4eU45cktqVUVWckZVVG5SSXJMdG9FX0FJVjNTeHVKb2UtcEZzVzROdU83b0xWdlliMGY5QkRKM3Zmb2R5aG1f?oc=5"
+    },
+    {
      "title": "パロ・アルト・ネットワークス【PANW】：株価・株式情報",
      "source": "Yahoo!ファイナンス",
      "published": "2026-12-22T23:56:06+00:00",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IM3ppcm5XWldCWHVTMEJhSjhyOFVGUWo4TXVHRjRlSURMWEM2TEFSYWtoREUxTXBDRllrdTJiZjd0Qm1SVW93QnZjZ2gwLTA?oc=5"
+    },
+    {
+     "title": "米国のサイバーセキュリティ株が下落、Cloudflareが2.59%下落",
+     "source": "KuCoin",
+     "published": "2026-12-22T15:16:31+00:00",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMm1vM09xSnM2b2VDOVdJMUR2SnVQa2FpR0hYMnVxTEhjX1pwQ1FQZjhCU2F2ZlV2TmFsWkM0TEtJLXQtOTlub0Ztd1l2REFoLTctSVZGUTRvMVdZR3NRVDBxTHR3OGplT1dkVF93M1Y4am1aMzhzcVZ3NFRoUVdya1FVN1Z5aVJBZ2VnYkg3d25Eak9R?oc=5"
     },
     {
      "title": "Cognizant、Palo Alto Networksとの提携を拡大、Prisma AIRSをAIセキュリティサービスに導入",
@@ -769,31 +787,13 @@
      "title": "OT セキュリティソリューション市場：2025 年 237.9 億米ドル、2032 年 637.4 億米ドルへ拡大",
      "source": "ニコニコニュース",
      "published": "2026-12-22T06:36:09+00:00",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuTmpZTXJUWFdCU1kyUEx3ckZDS0VweXpnaGdBUmlRVnRxdnhPdzNzbEl3ckhhZ0JpUS1GejE5VFlhZW0xSl9kV19hVkRsVnJud3h1c1FXM1ByVE9xa045NG5jeTJpSWo1MjNKX1pCYmVLaVZQeXAzUHdVVQ?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtczhwVm5lakRCYzhmaXEwWmNXQl9pRWhSZW1iUE5VTThyVEc3cHpxMDdWcjJLcjdxcFFfdHQ1NnJPbkY2V29uRjB2OFZQOTA1VHZPWQ?oc=5"
     },
     {
      "title": "パロアルト・ネットワークス（PANW）の株価、5年間で421％上昇し、割高感が見られる",
      "source": "Simply Wall St",
      "published": "2026-12-22T06:11:56+00:00",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTksxVkFNRFhqdjF1V0lyZVAyQlRuY196SmVmLWQ5em9YUnM5SWlZX3JvTFJSX3FKQU1BbHhhRlpHZm5BdGRqSUlpdEIxdVFiVDE2R0FWMWR6ZVkycG9pXzhMZmU4YlEyOHNXQnNqUHgzaVlHSjhfSnFwQmdwN2tDOTFsMC1qbF80d2kyWUU1dzM5NjJzbXdLQmh0M2vSAaIBQVVfeXFMT25pWkVCTXFZOV9CYmRNYV9EclBsMGtSOVRxY2Z3UW9DSTVZeEhEeHQ2YmpSNnA2VmJDc0JjVW02bFZJaVlWWnlnRjNqaFRnNzNLd1VIVEc4MWh1X1c3emFDbVBxOGZCTXBnN2l5QzJfQUgxT1hJSEl0RVl1NFFfWS14V1NxQzhqOUE3V1puYkVjQTFmUDhCbVoxVUhpZF8waURn?oc=5"
-    },
-    {
-     "title": "アンラボ、エンドポイントセキュリティ分野で「Frost Radar 2026」に初選出 AI懸念でセクター全体が急騰",
-     "source": "BigGo ファイナンス",
-     "published": "2026-12-22T03:36:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lY2JyVFRUZlVGQ3d3Q09QNlBVblUzazVaMVZveXNNVEVxOFI1d21qOEFuVjdsNGlSdmoydndWOU1ndE9IQ1NaQ0lTQ0Z0N0YyeXhxWldnZll2TllaWmdIaDdwbVZjZEUzVWpuNnRYQloySnQx?oc=5"
-    },
-    {
-     "title": "トレーダーが100万ドル規模のプットオプションを売り建て、パロアルト・ネットワークスが史上最高値を更新｜Options Income Daily",
-     "source": "Moomoo",
-     "published": "2026-12-22T01:36:43+00:00",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX3BoV1NnRG44eTRpaWRyc0NHNWZiN2hXUEdUQXJSU3NTVFVoelR0TkItb2JvN0hVLXBuenVyZmw4aGFiUk9rRkoxSzZ2T3YyV0FSbTNTNm1PbXhZUjl6X2plYzFHWndzR2xSNlFUNnB0dXlQU2Vjc2U0NVNlVTJIbUxJbVZsWEYtY0lCb2xBb1BEWW44YmNGUHQxSzczbnpuWXNSS3Bn?oc=5"
-    },
-    {
-     "title": "バーリ氏、5日でエヌビディアのポジションを全解消 パランティアの空売りを再開し評価額を「笑止千万」と批判",
-     "source": "BigGo ファイナンス",
-     "published": "2026-12-22T00:25:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xODJ2UFRUQ3NXUDRIeW50alRRNjY2SC1FWkV3c3A5aExkZndZZGtfZHNQWnppaEtpdGNDYzUycFVRWURmQnpQUk1URjlDTFZIaS1NV0p0eU1TVHFydmIzeTBJYVFQMWNZSGJNa01RbWZaN2NM?oc=5"
     }
    ]
   }
