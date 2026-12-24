@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T01:07:32+00:00",
+ "updatedAt": "2026-12-24T09:53:11+00:00",
  "source": "Google ニュース（RSS）の見出し",
  "news": {
   "MARKET": {
@@ -798,5 +798,66 @@
    ]
   }
  },
- "errors": {}
+ "errors": {
+  "MARKET": {
+   "message": "HTTPError: HTTP Error 503: Service Unavailable",
+   "since": "2026-12-24T09:47:58+00:00"
+  },
+  "7203": {
+   "message": "HTTPError: HTTP Error 503: Service Unavailable",
+   "since": "2026-12-24T09:47:58+00:00"
+  },
+  "6758": {
+   "message": "HTTPError: HTTP Error 503: Service Unavailable",
+   "since": "2026-12-24T09:47:58+00:00"
+  },
+  "9984": {
+   "message": "HTTPError: HTTP Error 503: Service Unavailable",
+   "since": "2026-12-24T09:47:58+00:00"
+  },
+  "AAPL": {
+   "message": "HTTPError: HTTP Error 503: Service Unavailable",
+   "since": "2026-12-24T09:47:58+00:00"
+  },
+  "NVDA": {
+   "message": "HTTPError: HTTP Error 503: Service Unavailable",
+   "since": "2026-12-24T09:47:58+00:00"
+  },
+  "MSFT": {
+   "message": "HTTPError: HTTP Error 503: Service Unavailable",
+   "since": "2026-12-24T09:47:58+00:00"
+  },
+  "TSLA": {
+   "message": "HTTPError: HTTP Error 503: Service Unavailable",
+   "since": "2026-12-24T09:47:58+00:00"
+  },
+  "SOXL": {
+   "message": "HTTPError: HTTP Error 503: Service Unavailable",
+   "since": "2026-12-24T09:47:58+00:00"
+  },
+  "DAL": {
+   "message": "HTTPError: HTTP Error 503: Service Unavailable",
+   "since": "2026-12-24T09:47:58+00:00"
+  },
+  "GEV": {
+   "message": "HTTPError: HTTP Error 503: Service Unavailable",
+   "since": "2026-12-24T09:47:58+00:00"
+  },
+  "OKLO": {
+   "message": "HTTPError: HTTP Error 503: Service Unavailable",
+   "since": "2026-12-24T09:47:58+00:00"
+  },
+  "SPCX": {
+   "message": "HTTPError: HTTP Error 503: Service Unavailable",
+   "since": "2026-12-24T09:47:58+00:00"
+  },
+  "CRWD": {
+   "message": "HTTPError: HTTP Error 503: Service Unavailable",
+   "since": "2026-12-24T09:47:58+00:00"
+  },
+  "PANW": {
+   "message": "HTTPError: HTTP Error 503: Service Unavailable",
+   "since": "2026-12-24T09:47:58+00:00"
+  }
+ }
 }
