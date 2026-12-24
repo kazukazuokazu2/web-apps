@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-24T06:08:42+00:00",
+ "updatedAt": "2026-12-24T13:55:52+00:00",
  "source": "Yahoo!ファイナンス（yfinance で取得）",
  "quotes": {
   "^N225": {
-   "price": 60673.1016,
+   "price": 60615.3906,
    "prevClose": 60196.6289,
    "monthAgo": 58644.6289,
    "yearStart": 50339.4805,
@@ -24,28 +24,28 @@
    "date": "2026-12-23"
   },
   "USDJPY": {
-   "price": 161.849,
+   "price": 161.962,
    "prevClose": 161.609,
    "monthAgo": 159.009,
    "yearStart": 156.413,
    "date": "2026-12-24"
   },
   "7203": {
-   "price": 3546.0,
+   "price": 3551.0,
    "prevClose": 3595.0,
    "monthAgo": 3311.0,
    "yearStart": 3356.0,
    "date": "2026-12-24"
   },
   "6758": {
-   "price": 4265.0,
+   "price": 4262.0,
    "prevClose": 4262.0,
    "monthAgo": 4322.0,
    "yearStart": 4024.0,
    "date": "2026-12-24"
   },
   "9984": {
-   "price": 4527.0,
+   "price": 4517.0,
    "prevClose": 4429.0,
    "monthAgo": 3166.0,
    "yearStart": 4400.0,
@@ -94,39 +94,39 @@
    "date": "2026-12-23"
   },
   "GEV": {
-   "price": 799.2,
-   "prevClose": 822.17,
-   "monthAgo": 699.33,
+   "price": 814.77,
+   "prevClose": 799.2,
+   "monthAgo": 756.71,
    "yearStart": 653.57,
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "OKLO": {
-   "price": 20.39,
-   "prevClose": 21.88,
-   "monthAgo": 19.85,
+   "price": 20.48,
+   "prevClose": 20.39,
+   "monthAgo": 20.77,
    "yearStart": 71.76,
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "SPCX": {
-   "price": 150.35,
-   "prevClose": 151.77,
-   "monthAgo": 127.79,
+   "price": 154.91,
+   "prevClose": 150.35,
+   "monthAgo": 133.35,
    "yearStart": null,
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "CRWD": {
-   "price": 253.46,
-   "prevClose": 256.12,
-   "monthAgo": 229.44,
+   "price": 257.07,
+   "prevClose": 253.46,
+   "monthAgo": 208.97,
    "yearStart": 117.19,
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "PANW": {
-   "price": 492.88,
-   "prevClose": 493.26,
-   "monthAgo": 343.32,
+   "price": 496.6,
+   "prevClose": 492.88,
+   "monthAgo": 353.43,
    "yearStart": 184.2,
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   }
  },
  "errors": {}
