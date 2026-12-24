@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T19:29:47+00:00",
+ "updatedAt": "2026-12-24T23:46:23+00:00",
  "source": "Yahoo!ファイナンス（yfinance で取得）",
  "quotes": {
   "^N225": {
@@ -24,32 +24,32 @@
    "date": "2026-12-24"
   },
   "USDJPY": {
-   "price": 161.903,
+   "price": 161.92,
    "prevClose": 161.609,
    "monthAgo": 159.009,
    "yearStart": 156.413,
    "date": "2026-12-24"
   },
   "7203": {
-   "price": 3595.0,
-   "prevClose": 3573.0,
-   "monthAgo": 3312.0,
+   "price": 3551.0,
+   "prevClose": 3595.0,
+   "monthAgo": 3311.0,
    "yearStart": 3356.0,
-   "date": "2026-12-23"
+   "date": "2026-12-24"
   },
   "6758": {
    "price": 4262.0,
-   "prevClose": 4258.0,
-   "monthAgo": 4312.0,
+   "prevClose": 4262.0,
+   "monthAgo": 4322.0,
    "yearStart": 4024.0,
-   "date": "2026-12-23"
+   "date": "2026-12-24"
   },
   "9984": {
-   "price": 4429.0,
+   "price": 4517.0,
    "prevClose": 4429.0,
-   "monthAgo": 3025.0,
+   "monthAgo": 3166.0,
    "yearStart": 4400.0,
-   "date": "2026-12-23"
+   "date": "2026-12-24"
   },
   "AAPL": {
    "price": 345.67,
