@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-24T23:46:23+00:00",
+ "updatedAt": "2026-12-25T06:03:23+00:00",
  "source": "Yahoo!ファイナンス（yfinance で取得）",
  "quotes": {
   "^N225": {
-   "price": 60196.6289,
-   "prevClose": 61013.6016,
-   "monthAgo": 56436.6484,
+   "price": 60233.5781,
+   "prevClose": 60615.3906,
+   "monthAgo": 57011.6211,
    "yearStart": 50339.4805,
-   "date": "2026-12-23"
+   "date": "2026-12-25"
   },
   "^NDX": {
-   "price": 28003.5117,
+   "price": 28003.5098,
    "prevClose": 27865.0391,
    "monthAgo": 26214.1699,
    "yearStart": 25249.8496,
@@ -24,32 +24,32 @@
    "date": "2026-12-24"
   },
   "USDJPY": {
-   "price": 161.92,
-   "prevClose": 161.609,
-   "monthAgo": 159.009,
+   "price": 161.941,
+   "prevClose": 161.809,
+   "monthAgo": 159.262,
    "yearStart": 156.413,
-   "date": "2026-12-24"
+   "date": "2026-12-25"
   },
   "7203": {
-   "price": 3551.0,
-   "prevClose": 3595.0,
-   "monthAgo": 3311.0,
+   "price": 3550.0,
+   "prevClose": 3551.0,
+   "monthAgo": 3406.0,
    "yearStart": 3356.0,
-   "date": "2026-12-24"
+   "date": "2026-12-25"
   },
   "6758": {
-   "price": 4262.0,
+   "price": 4252.0,
    "prevClose": 4262.0,
-   "monthAgo": 4322.0,
+   "monthAgo": 4513.0,
    "yearStart": 4024.0,
-   "date": "2026-12-24"
+   "date": "2026-12-25"
   },
   "9984": {
-   "price": 4517.0,
-   "prevClose": 4429.0,
-   "monthAgo": 3166.0,
+   "price": 4414.0,
+   "prevClose": 4517.0,
+   "monthAgo": 2696.5,
    "yearStart": 4400.0,
-   "date": "2026-12-24"
+   "date": "2026-12-25"
   },
   "AAPL": {
    "price": 345.67,
