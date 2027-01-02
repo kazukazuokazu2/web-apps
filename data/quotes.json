@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T06:57:47+00:00",
+ "updatedAt": "2027-01-02T01:57:25+00:00",
  "source": "Yahoo!ファイナンス（yfinance で取得）",
  "quotes": {
   "^N225": {
@@ -24,11 +24,11 @@
    "date": "2026-12-31"
   },
   "USDJPY": {
-   "price": 162.55,
-   "prevClose": 162.427,
-   "monthAgo": 159.611,
-   "yearStart": 162.427,
-   "date": "2027-01-01"
+   "price": 162.427,
+   "prevClose": 162.736,
+   "monthAgo": 159.561,
+   "yearStart": 156.413,
+   "date": "2026-12-31"
   },
   "7203": {
    "price": 3627.0,
